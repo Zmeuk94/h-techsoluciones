@@ -5,212 +5,131 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>H-Tech Soluciones: checador digital, punto de venta y sitios web para PyMEs</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#F1F4FA;--surface:#fff;--ink:#0E1A3A;--muted:#4B5878;--line:#D5DCEB;--brand:#1F3FBF;--brand-ink:#fff;--stamp:#FFC83D;--stamp-ink:#0E1A3A;--night:#0E1A3A;--night-ink:#EAF0FF;
---head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1226;--surface:#121C38;--ink:#E8EDFB;--muted:#A3AFCB;--line:#26335A;--brand:#7C97FF;--brand-ink:#0A1226;--night:#050A18;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0A1226;--surface:#121C38;--ink:#E8EDFB;--muted:#A3AFCB;--line:#26335A;--brand:#7C97FF;--brand-ink:#0A1226;--night:#050A18;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--body)}
-h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0;letter-spacing:-.02em}
-h1{font-size:clamp(2.2rem,6.4vw,4rem);font-weight:800}
-h2{font-size:clamp(1.6rem,4.2vw,2.4rem);font-weight:800}
-h3{font-size:1.15rem;font-weight:600}
-p{margin:0}a{color:inherit}
-:focus-visible{outline:3px solid var(--stamp);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.top{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;padding:16px 0}
-.logo{font:800 1.3rem var(--head);text-decoration:none}
-.logo b{background:var(--stamp);color:var(--stamp-ink);padding:0 .3em;border-radius:4px;margin-right:4px}
-nav{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.95rem;color:var(--muted)}
-nav a{text-decoration:none}nav a:hover{color:var(--ink)}
-.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:13px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font:600 1rem var(--body)}
-.btn:hover{filter:brightness(1.08)}
-.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
-.hero{padding:80px 0 96px}.hero h1{max-width:14em}
-.tag{font-weight:600;color:var(--brand);margin-bottom:14px}
-.lead{font-size:1.18rem;color:var(--muted);margin:20px 0 26px;max-width:38em}
-.row{display:flex;gap:12px;flex-wrap:wrap}
-.trust{display:grid;gap:14px;margin-top:40px}
-@media(min-width:800px){.trust{grid-template-columns:repeat(3,1fr)}}
-.trust div{border-top:3px solid var(--stamp);padding-top:10px}
-.trust b{display:block}.trust span{color:var(--muted);font-size:.95rem}
-section.block{padding:96px 0;border-top:1px solid var(--line)}
-.lede{max-width:40em;color:var(--muted);margin-top:12px}
-.two{display:grid;gap:28px;margin-top:30px}
-@media(min-width:860px){.two{grid-template-columns:1fr 1fr}}
-.price{background:var(--night);color:var(--night-ink);border-radius:14px;padding:24px;box-shadow:8px 8px 0 var(--stamp);align-self:start}
-.price .big{font:800 2.6rem var(--head);color:var(--stamp)}
-.price .big small{font-size:1rem;color:var(--night-ink);font-weight:600}
-.price p{color:#B9C5E6;margin:4px 0 18px}
-.price .btn{background:var(--stamp);color:var(--stamp-ink)}
-details.more{border:0;padding:0}details.more summary{display:inline-block;border:2px solid var(--line);border-radius:10px;padding:10px 18px;font-size:1rem}details.more[open] summary{margin-bottom:18px}
-ul.feat{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-ul.feat li{border-left:3px solid var(--brand);padding-left:14px}
-ul.feat b{display:block}ul.feat span{color:var(--muted);font-size:.97rem}
-.pkgs{display:grid;gap:18px;margin-top:30px}
-@media(min-width:860px){.pkgs{grid-template-columns:repeat(3,1fr)}}
-.pkg{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
-.pkg.hot{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--stamp)}
-.pkg .p{font:800 2rem var(--head)}
-.pkg .badge{align-self:flex-start;background:var(--stamp);color:var(--stamp-ink);font-weight:600;font-size:.85rem;padding:2px 10px;border-radius:99px}
-.pkg p{color:var(--muted);font-size:.96rem}
-.pkg .ren{border-top:1px dashed var(--line);padding-top:10px;margin-top:auto}
-.note{margin-top:18px;color:var(--muted)}
-.combo{display:grid;gap:18px;margin-top:28px}
-@media(min-width:860px){.combo{grid-template-columns:1fr 1fr}}
-.combo div{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--stamp);border-radius:12px;padding:20px}
-.combo p{color:var(--muted);margin-top:8px}
-.tw{overflow-x:auto;margin-top:26px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-table{border-collapse:collapse;width:100%;min-width:560px;font-size:.97rem}
-th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-family:var(--head)}tr:last-child td{border-bottom:0}
-details{border-top:1px solid var(--line);padding:16px 0}
-details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:600;font-size:1.05rem}
-details p{color:var(--muted);margin-top:10px;max-width:42em}
-.contact{background:var(--night);color:var(--night-ink);border:0}
-.contact .lede{color:#B9C5E6}
-form{display:grid;gap:14px;margin-top:26px;max-width:520px}
-label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
-input,select{font:400 1rem var(--body);padding:12px 14px;border-radius:8px;border:2px solid #34457A;background:#fff;color:#0E1A3A;width:100%}
-[hidden]{display:none!important}
-.gate{background:var(--surface);border:2px solid var(--ink);border-radius:14px;padding:22px;max-width:560px;box-shadow:6px 6px 0 var(--stamp)}
-.gate p{color:var(--muted)}
-.gate input{border-color:var(--line)}
-footer{padding:26px 0 40px;color:var(--muted);font-size:.92rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
-</style>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="animaciones.css">
+
+<script>document.documentElement.className="js"</script>
 </head>
 <body>
-<div class="wrap">
-<header class="top">
-  <a class="logo" href="#inicio"><b>H</b>Tech Soluciones</a>
-  <nav aria-label="Principal"><a href="#checador">Checador Digital</a><a href="#pos">Punto de Venta</a><a href="#web">Sitios Web</a><a href="#faq">Preguntas Frecuentes</a></nav>
-  <a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20cotizar" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
-</header>
+<div id="bar" aria-hidden="true"></div>
 
-<main id="inicio">
-<section class="hero">
-  <p class="tag">Soluciones tecnológicas prácticas para PyMEs</p>
-  <h1>Controla tu equipo, cobra sin suscripciones y lleva tu negocio a internet.</h1>
-  <p class="lead">Checador digital, punto de venta sin rentas y sitios web profesionales. Precios claros desde el primer día.</p>
-  <div class="row">
-    <a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Solicitar información por WhatsApp</a>
-    <a class="btn ghost" href="#precios">Ver tabla de precios</a>
+<div class="px hero" id="inicio">
+  <div class="L blob" aria-hidden="true" data-s=".3" style="width:420px;height:420px;background:#B7A6FF;left:-120px;top:40px"></div>
+  <div class="L blob" aria-hidden="true" data-s=".5" style="width:340px;height:340px;background:#2EE6A6;right:-80px;top:260px"></div>
+  <div class="L blob" aria-hidden="true" data-s=".2" style="width:260px;height:260px;background:#FF8A6B;right:30%;top:-60px;opacity:.4"></div>
+  <div class="wrap">
+    <header class="top">
+      <a class="logo" href="#inicio"><b>H</b>Tech Soluciones</a>
+      <nav aria-label="Principal"><a href="#soluciones">Soluciones</a><a href="#cotiza">Cotiza</a><a href="#faq">Preguntas</a></nav>
+    </header>
+    <div class="grid">
+      <div>
+        <span class="hi">👋 Tecnología práctica para PyMEs</span>
+        <h1>Tu negocio más fácil: controla a tu equipo, cobra sin rentas y preséntate en internet.</h1>
+        <p class="lead">Te ayudamos a empezar en días, con precios claros y alguien real que te atiende.</p>
+        <p class="ask">¿Qué necesitas hoy?</p>
+        <div class="pick" role="group" aria-label="Elige lo que necesitas">
+          <button type="button" data-v="Checador Digital">⏱️ Controlar a mi equipo</button>
+          <button type="button" data-v="Punto de Venta">🧾 Cobrar sin rentas</button>
+          <button type="button" data-v="Sitio Web">🌐 Tener mi sitio web</button>
+        </div>
+        <div class="price"><b>$15 MXN</b><span>por usuario al mes en el checador</span></div>
+      </div>
+      <div class="phone rv" aria-hidden="true">
+        <div class="pill" data-s=".12" style="top:-14px;right:-12px">📍 En la sucursal</div>
+        <div class="h"><span>Hoy</span><span>Checador</span></div>
+        <div class="t" id="clk">08:02</div>
+        <small>Entrada registrada</small>
+        <div class="ok"><i>✓</i><div><b>¡Buen día, Ana!</b><br><small>Ubicación y foto verificadas</small></div></div>
+        <div class="pill" data-s=".2" style="bottom:-16px;left:-14px;background:var(--mint);color:var(--on-mint)">🏠 Home office listo</div>
+      </div>
+    </div>
   </div>
-  
-</section>
+</div>
 
-<section class="block" id="checador">
-  <h2>Control de asistencia para oficina, sucursales y trabajo remoto</h2>
-  <p class="lede">Olvídate de las libretas y de relojes checadores costosos que fallan. Administra las entradas, salidas y retardos de todo tu personal desde un solo panel, ya sea que trabajen en sitio o desde casa.</p>
-  <div class="two">
-    <details class="more"><summary>Ver qué incluye</summary><ul class="feat">
-      <li><b>Modalidad Home Office</b><span>Registro desde celular o computadora con validación de ubicación (GPS) y evidencia fotográfica al checar.</span></li>
-      <li><b>Modalidad Presencial</b><span>Modo kiosco en tablet o integración opcional con equipos biométricos físicos.</span></li>
-      <li><b>Reportes automáticos</b><span>Exportación clara de asistencias, retardos e incidencias lista para cálculo de nómina.</span></li>
-      <li><b>Multisucursal</b><span>Controla uno o varios centros de trabajo desde la misma cuenta administrativa.</span></li>
-    </ul></details>
-    <div class="price">
-      <h3>Esquema de inversión</h3>
-      <div class="big" style="margin-top:12px">$999 <small>MXN pago único</small></div>
-      <p>Activación, configuración de geocercas y sucursales, y puesta en marcha.</p>
-      <div class="big">$15 <small>MXN / mes por usuario activo</small></div>
-      <p>Pagas únicamente por el personal que utilizas.</p>
-      <a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Quiero%20activar%20mi%20checador" target="_blank" rel="noopener">Activar mi checador por $999 MXN</a>
+<main>
+<section class="block" id="soluciones">
+  <div class="wrap">
+    <h2 class="rv">Elige tu herramienta. Empezamos juntos.</h2>
+    <p class="lede rv">Una, dos o las tres: tú decides y nosotros lo dejamos funcionando.</p>
+    <div class="bento">
+      <div class="card a rv"><span class="ic" aria-hidden="true">⏱️</span><h3>Checador digital</h3><p>Entradas, salidas y retardos de tu equipo en oficina, sucursales o casa, con ubicación y foto al checar.</p><a href="#cotiza" data-v="Checador Digital">Lo quiero →</a></div>
+      <div class="card b rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">🧾</span><h3>Punto de venta</h3><p>Cobra y controla tu inventario con un solo pago, sin mensualidades eternas.</p><a href="#cotiza" data-v="Punto de Venta" style="color:var(--lav)">Lo quiero →</a></div>
+      <div class="card c rv" style="transition-delay:.2s"><span class="ic" aria-hidden="true">🌐</span><h3>Sitio web profesional</h3><p>Páginas rápidas, listas para el celular y con botón directo a WhatsApp.</p><a href="#cotiza" data-v="Sitio Web">Lo quiero →</a></div>
     </div>
   </div>
 </section>
 
-<section class="block" id="pos">
-  <h2>Tu sistema de cobro e inventario en un solo pago</h2>
-  <p class="lede">Diseñado para comercios, tiendas, cafeterías y negocios que buscan agilizar su caja y controlar su mercancía sin quedar amarrados a mensualidades eternas.</p>
-  <div class="two">
-    <details class="more"><summary>Ver qué incluye</summary><ul class="feat">
-      <li><b>Cobro ágil en caja</b><span>Compatible con lectores de código de barras, impresoras térmicas de tickets y cajones de dinero.</span></li>
-      <li><b>Control de inventario</b><span>Alertas de stock bajo, entradas, salidas y cortes de caja detallados por turno.</span></li>
-      <li><b>Operación estable</b><span>Trabaja de forma fluida sin depender de rentas mensuales forzosas para seguir operando tu caja.</span></li>
-      <li><b>Kits de hardware opcionales</b><span>Te asesoramos y equipamos con equipo listo para conectar y vender.</span></li>
-    </ul></details>
-    <div class="price">
-      <h3>Esquema de inversión</h3>
-      <p style="margin-top:12px"><b style="color:var(--stamp)">Licencia perpetua (pago único).</b> Instalación, configuración inicial de catálogo e impuestos y capacitación a cajeros.</p>
-      <p><b style="color:var(--stamp)">Póliza anual opcional.</b> Actualizaciones, ajustes operativos y soporte técnico prioritario. El primer año va incluido en tu compra.</p>
-      <a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Quiero%20cotizar%20Punto%20de%20Venta" target="_blank" rel="noopener">Cotizar Punto de Venta</a>
+<section class="block" style="padding-top:20px">
+  <div class="wrap">
+    <h2 class="rv">Así de sencillo</h2>
+    <div class="steps">
+      <div class="step rv"><i>1</i><div><h3>Cuéntanos de tu negocio</h3><p>Déjanos tus datos en un minuto.</p></div></div>
+      <div class="step rv" style="transition-delay:.1s"><i>2</i><div><h3>Te cotizamos a tu medida</h3><p>Sin letras chiquitas ni compromiso.</p></div></div>
+      <div class="step rv" style="transition-delay:.2s"><i>3</i><div><h3>Lo dejamos funcionando</h3><p>Tu operación lista en días, no en meses.</p></div></div>
     </div>
   </div>
 </section>
 
-<section class="block" id="web">
-  <h2>Presencia digital que convierte visitas en clientes</h2>
-  <p class="lede">Creamos páginas web rápidas, modernas y adaptadas a cualquier celular para que tu negocio proyecte confianza y reciba prospectos todos los días.</p>
-  <div class="pkgs">
-    <div class="pkg"><h3>Presencia Express (Landing Page)</h3><div class="p">$3,499 <small style="font:600 .9rem var(--body)">MXN pago único</small></div><p>Ideal para negocios locales, consultorios y servicios. 1 página con hasta 5 secciones estratégicas, diseño adaptable a móvil, botón directo a WhatsApp, formulario de contacto y certificado SSL.</p><p class="ren">Renovación anual (dominio + hosting): $1,299 MXN</p></div>
-    <div class="pkg hot"><span class="badge">El más solicitado</span><h3>PyME Corporativo</h3><div class="p">$5,999 <small style="font:600 .9rem var(--body)">MXN pago único</small></div><p>Ideal para empresas que buscan consolidar su marca. Hasta 6 secciones internas (Inicio, Nosotros, Servicios, Galería, Ubicación, Contacto), optimización básica en buscadores (SEO) y 1 correo corporativo.</p><p class="ren">Renovación anual (dominio + hosting): $1,699 MXN</p></div>
-    <div class="pkg"><h3>Catálogo o Tienda en Línea</h3><div class="p">$9,999 <small style="font:600 .9rem var(--body)">MXN pago único</small></div><p>Ideal para mostrar productos o vender por internet. Catálogo autoadministrable, carrito o pedidos directos por WhatsApp o pasarela de pago, y capacitación de administración.</p><p class="ren">Renovación anual (dominio + hosting): $2,499 MXN</p></div>
+<section class="band px" aria-label="Por qué H-Tech">
+  <div class="L blob" aria-hidden="true" data-s=".35" style="width:320px;height:320px;background:#6C4DFF;right:-60px;top:-60px"></div>
+  <div class="L blob" aria-hidden="true" data-s=".5" style="width:240px;height:240px;background:#2EE6A6;left:-60px;bottom:-60px;opacity:.35"></div>
+  <div class="wrap">
+    <h2 class="rv">Menos papeleo. Más tiempo para tu negocio.</h2>
+    <div class="pts">
+      <div class="rv"><b>Precios claros</b><span>Sin letras chiquitas ni rentas ocultas.</span></div>
+      <div class="rv" style="transition-delay:.1s"><b>Implementación rápida</b><span>Tu operación lista en días.</span></div>
+      <div class="rv" style="transition-delay:.2s"><b>Soporte directo</b><span>Atención cercana con respaldo técnico real.</span></div>
+    </div>
   </div>
-  <p class="note">Todos los paquetes incluyen el primer año de dominio y hosting sin costo adicional.</p>
-  <p style="margin-top:20px"><a class="btn" href="https://wa.me/52XXXXXXXXXX?text=Quiero%20un%20sitio%20web" target="_blank" rel="noopener">Elegir paquete web</a></p>
 </section>
 
-<section class="block" id="paquetes">
-  <h2>Todo en uno para tu negocio</h2>
-  <p class="lede">Si estás abriendo un negocio o modernizando tu operación actual, combina nuestras soluciones y obtén beneficios preferenciales.</p>
-  <div class="combo">
-    <div><h3>Combo Operación Total</h3><p>Checador + Punto de Venta. Al adquirir tu licencia de Punto de Venta, obtienes 50% de descuento en la activación inicial ($999 MXN) de tu checador digital.</p></div>
-    <div><h3>Combo Impulso PyME</h3><p>Checador o POS + Sitio Web. Al contratar cualquiera de nuestros sistemas operativos, recibe $1,000 MXN de descuento en tu sitio web PyME Corporativo.</p></div>
+<section class="block">
+  <div class="wrap">
+    <h2 class="rv">Combina y ahorra</h2>
+    <div class="combo">
+      <div class="rv"><h3>Operación Total</h3><p>Checador + Punto de Venta. Al adquirir tu punto de venta, la activación de tu checador tiene 50% de descuento.</p></div>
+      <div class="rv" style="transition-delay:.1s"><h3>Impulso PyME</h3><p>Checador o Punto de Venta + Sitio Web. Al contratar cualquiera de nuestros sistemas, recibes descuento en tu sitio web.</p></div>
+    </div>
   </div>
-  <h3 id="precios" style="margin-top:44px">Tabla de precios</h3>
-  <form id="gate" class="gate">
-    <h3>Desbloquea la tabla completa de costos</h3>
-    <p>Déjanos tus datos y la verás al instante. Todos los campos son obligatorios.</p>
-    <label>Nombre completo<input name="n" required autocomplete="name"></label>
-    <label>Correo electrónico<input name="c" type="email" required autocomplete="email"></label>
-    <label>Teléfono<input name="t" type="tel" required autocomplete="tel" minlength="10"></label>
-    <label>¿Cuántos empleados tienes?<input name="e" type="number" min="1" step="1" required inputmode="numeric"></label>
-    <button class="btn" type="submit">Ver tabla de costos</button>
-  </form>
-  <p id="leadmsg" class="note" hidden>Gracias. Si quieres que te contactemos, envíanos tus datos por WhatsApp: <a id="wa-lead" href="#" target="_blank" rel="noopener"><b>Enviar mis datos</b></a></p>
-  <div class="tw" id="tabla" hidden><table>
-    <thead><tr><th>Solución</th><th>Inversión inicial</th><th>Recurrente</th></tr></thead>
-    <tbody>
-      <tr><td>Checador Digital</td><td>$999 MXN activación</td><td>$15 MXN / mes por usuario activo</td></tr>
-      <tr><td>Punto de Venta</td><td>Licencia perpetua (cotiza)</td><td>Póliza anual opcional (1.er año incluido)</td></tr>
-      <tr><td>Presencia Express</td><td>$3,499 MXN</td><td>$1,299 MXN / año desde el 2.º año</td></tr>
-      <tr><td>PyME Corporativo</td><td>$5,999 MXN</td><td>$1,699 MXN / año desde el 2.º año</td></tr>
-      <tr><td>Catálogo o Tienda en Línea</td><td>$9,999 MXN</td><td>$2,499 MXN / año desde el 2.º año</td></tr>
-    </tbody></table></div>
 </section>
+
+<div class="formwrap px" id="cotiza">
+  <div class="L blob" aria-hidden="true" data-s=".3" style="width:300px;height:300px;background:#B7A6FF;right:-80px;top:-40px"></div>
+  <div class="wrap">
+    <h2 class="rv">¿Hablamos? Cuéntanos de tu negocio</h2>
+    <p class="lede rv">Te enviamos tu cotización a la medida. Todos los campos son obligatorios.</p>
+    <div class="form-box rv">
+      <form id="f">
+        <label>Nombre completo<input name="n" required autocomplete="name"></label>
+        <label>Correo electrónico<input name="c" type="email" required autocomplete="email"></label>
+        <label>Teléfono / WhatsApp<input name="t" type="tel" required minlength="10" autocomplete="tel"></label>
+        <label>¿Cuántos empleados tienes?<input name="e" type="number" min="1" step="1" required inputmode="numeric"></label>
+        <label>Solución de interés<select name="s" id="sel"><option>Checador Digital</option><option>Punto de Venta</option><option>Sitio Web</option><option>Paquete Combinado</option></select></label>
+        <button class="btn" type="submit">Quiero mi cotización</button>
+      </form>
+      <div class="sent" id="sent" hidden>
+        <h3>¡Gracias! Último paso</h3>
+        <p>Envíanos tus datos por el medio que prefieras y te respondemos con tu cotización.</p>
+        <div class="row"><a class="btn mint" id="wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a><a class="btn soft" id="mail" href="#">Enviar por correo</a></div>
+      </div>
+    </div>
+  </div>
+</div>
 
 <section class="block" id="faq">
-  <h2>Preguntas frecuentes</h2>
-  <div style="margin-top:22px">
-    <details><summary>¿El Punto de Venta realmente no cobra renta mensual?</summary><p>Así es. Pagas tu licencia una sola vez y el sistema es tuyo. El primer año incluye mantenimiento y actualizaciones (upgrades); a partir del segundo año, puedes renovar tu póliza anual opcional si deseas seguir recibiendo mejoras y soporte prioritario.</p></details>
-    <details><summary>¿Cómo funciona el cobro del Checador Digital?</summary><p>Realizas un pago único inicial de $999 MXN por la activación y configuración de tu empresa. Después, solo pagas $15 MXN al mes por cada empleado activo que utilice la plataforma.</p></details>
-    <details><summary>¿Puedo usar el checador si tengo empleados en oficina y otros en Home Office?</summary><p>Sí. Ambos esquemas conviven en la misma cuenta: puedes configurar puntos presenciales y permitir registro remoto con ubicación GPS y fotografía para tu equipo fuera de oficina.</p></details>
-    <details><summary>¿Qué pasa después del primer año con mi Sitio Web?</summary><p>Tu sitio sigue funcionando con normalidad al cubrir únicamente la renovación anual de tu dominio y alojamiento (hosting), según el paquete contratado.</p></details>
-    <details><summary>¿Emiten factura fiscal?</summary><p>Sí, todos nuestros servicios y licencias pueden facturarse en México.</p></details>
-  </div>
-</section>
-
-<section class="block contact" id="contacto">
-  <div class="wrap" style="padding:0">
-  <h2>¿Listo para ordenar tu operación sin pagar rentas de más?</h2>
-  <p class="lede">Escríbenos hoy mismo. Te asesoramos sin compromiso para elegir la herramienta o paquete exacto que necesita tu empresa.</p>
-  <form id="f">
-    <label>Nombre completo<input name="n" required autocomplete="name"></label>
-    <label>Nombre de tu empresa<input name="e" autocomplete="organization"></label>
-    <label>Teléfono / WhatsApp<input name="t" type="tel" required autocomplete="tel"></label>
-    <label>Solución de interés<select name="s"><option>Checador Digital</option><option>Punto de Venta</option><option>Sitio Web</option><option>Paquete Combinado</option></select></label>
-    <button class="btn" style="background:var(--stamp);color:var(--stamp-ink)" type="submit">Enviar solicitud</button>
-  </form>
+  <div class="wrap">
+    <h2 class="rv">Preguntas frecuentes</h2>
+    <div style="margin-top:24px">
+      <details><summary>¿Cómo se cobra el checador digital?</summary><p>Pagas $15 MXN al mes por cada empleado activo. Además hay una activación inicial, que te confirmamos al cotizar.</p></details>
+      <details><summary>¿El punto de venta realmente no cobra renta mensual?</summary><p>Así es. Pagas tu licencia una sola vez y el primer año incluye mantenimiento y actualizaciones. Después puedes renovar una póliza anual opcional si quieres seguir recibiendo mejoras y soporte prioritario.</p></details>
+      <details><summary>¿Puedo tener empleados en oficina y otros en home office?</summary><p>Sí. Conviven en la misma cuenta: puntos presenciales y registro remoto con ubicación GPS y fotografía.</p></details>
+      <details><summary>¿Qué pasa con mi sitio web después del primer año?</summary><p>Sigue funcionando con normalidad. Solo renuevas el dominio y el alojamiento (hosting) del paquete que elijas.</p></details>
+      <details><summary>¿Emiten factura fiscal?</summary><p>Sí, todos nuestros servicios y licencias pueden facturarse en México.</p></details>
+    </div>
   </div>
 </section>
 </main>
-</div>
 
 <footer>
 <div class="wrap">
@@ -219,29 +138,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 </div>
 </footer>
 
-<script>
-function unlock(d){
-  document.getElementById("gate").hidden=true;
-  document.getElementById("tabla").hidden=false;
-  if(d){var m="Hola, quiero cotizar. Nombre: "+d.get("n")+". Correo: "+d.get("c")+". Teléfono: "+d.get("t")+". Empleados: "+d.get("e")+".";
-    document.getElementById("wa-lead").href="https://wa.me/52XXXXXXXXXX?text="+encodeURIComponent(m);
-    document.getElementById("leadmsg").hidden=false;}
-}
-try{if(sessionStorage.getItem("tabla_ok")==="1")unlock(null);}catch(e){}
-document.getElementById("gate").addEventListener("submit",function(ev){
-  ev.preventDefault();
-  var d=new FormData(ev.target);
-  if(!d.get("n").trim()||!d.get("c").trim()||!d.get("t").trim()||!(parseInt(d.get("e"),10)>0))return;
-  try{sessionStorage.setItem("tabla_ok","1");}catch(e){}
-  unlock(d);
-  document.getElementById("tabla").scrollIntoView({block:"center"});
-});
-document.getElementById("f").addEventListener("submit",function(ev){
-  ev.preventDefault();
-  var d=new FormData(ev.target);
-  var b="Nombre: "+d.get("n")+"\nEmpresa: "+d.get("e")+"\nTeléfono: "+d.get("t")+"\nInterés: "+d.get("s");
-  location.href="mailto:contacto@htechsoluciones.com.mx?subject="+encodeURIComponent("Solicitud de información: "+d.get("s"))+"&body="+encodeURIComponent(b);
-});
-</script>
+<a class="btn mint fab" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20cotizar" target="_blank" rel="noopener">💬 Cotizar por WhatsApp</a>
+
+<script src="animaciones.js" defer></script>
+<script src="app.js" defer></script>
 </body>
 </html>

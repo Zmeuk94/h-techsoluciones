@@ -1,0 +1,35 @@
+/* Animaciones de H-Tech Soluciones */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.pick button{transition:none}.js .rv{opacity:1;transform:none;transition:none}}
+#bar{position:fixed;top:0;left:0;right:0;height:4px;z-index:30;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,var(--lav),var(--mint),var(--coral))}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@keyframes drift{0%,100%{translate:0 0;scale:1}50%{translate:24px -20px;scale:1.08}}
+@keyframes pop{0%{scale:.6;opacity:0}70%{scale:1.08}100%{scale:1;opacity:1}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(46,230,166,.6)}100%{box-shadow:0 0 0 18px rgba(46,230,166,0)}}
+@keyframes shine{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+.hero .grid>div:first-child>*{animation:up .8s both}
+.hero .grid>div:first-child>:nth-child(2){animation-delay:.08s}
+.hero .grid>div:first-child>:nth-child(3){animation-delay:.16s}
+.hero .grid>div:first-child>:nth-child(4){animation-delay:.24s}
+.hero .grid>div:first-child>:nth-child(5){animation-delay:.32s}
+.hero .grid>div:first-child>:nth-child(6){animation-delay:.4s}
+.blob{animation:drift 14s ease-in-out infinite}
+.blob:nth-of-type(2){animation-duration:18s;animation-delay:-4s}
+.phone{animation:float 6s ease-in-out infinite}
+.pill{animation:float 5s ease-in-out infinite}
+.phone .pill:last-child{animation-delay:-2.5s}
+.phone .ok i{animation:ring 2s ease-out infinite}
+.fab{animation:ring 2.4s ease-out infinite}
+.price{animation:ring 2.6s ease-out infinite}
+form .btn{background-image:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);background-size:200% 100%;animation:shine 3s linear infinite}
+.pick button:active,.btn:active{transform:scale(.96)}
+.js .card.rv.in{transition:transform .3s ease,box-shadow .3s ease;transition-delay:0s!important}
+.js .card.rv.in:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 24px 40px -18px rgba(108,77,255,.5)}
+.js .step.in i{animation:pop .6s both}
+.sent:not([hidden]){animation:pop .5s both}
+details[open] p{animation:fade .4s both}
+}

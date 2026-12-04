@@ -1,0 +1,17 @@
+{
+  "parallax": {
+    "activo": true,
+    "intensidad": 1
+  },
+  "aparecer": {
+    "activo": true,
+    "umbral": 0.15
+  },
+  "barraProgreso": {
+    "activo": true
+  },
+  "reloj": {
+    "activo": false,
+    "comentario": "Pon true para que la tarjeta del celular muestre la hora real."
+  }
+}
