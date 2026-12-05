@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>H-Tech Soluciones · Propuestas de logo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0F1E36;--muted:#52607A;--bg:#F4F6FA;--line:#DCE3ED;--night:#0B1A33}
+  body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Instrument Sans",system-ui,sans-serif;padding:40px 24px}
+  h1{font:800 2rem "Bricolage Grotesque",sans-serif;margin:0 0 4px;letter-spacing:-.02em}
+  p.lead{color:var(--muted);margin:0 0 32px}
+  .grid{display:grid;gap:24px;max-width:1100px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+  .card header{display:flex;justify-content:space-between;align-items:baseline;padding:18px 24px;border-bottom:1px solid var(--line)}
+  .card header h2{font:800 1.2rem "Bricolage Grotesque",sans-serif;margin:0}
+  .card header span{color:var(--muted);font-size:.9rem}
+  .tag{background:#E8EEFB;color:#1F4FD8;font-weight:600;font-size:.8rem;padding:3px 10px;border-radius:99px;margin-left:8px}
+  .row{display:grid;grid-template-columns:1.6fr 1.6fr .8fr;}
+  .cell{display:flex;align-items:center;justify-content:center;padding:32px 20px;min-height:150px}
+  .cell.dark{background:var(--night)}
+  .cell.small{gap:18px;border-left:1px solid var(--line)}
+  .wm text{font-family:"Bricolage Grotesque",sans-serif}
+  @media(max-width:760px){.row{grid-template-columns:1fr}.cell.small{border-left:0}}
+</style>
+</head>
+<body>
+<h1>H-Tech Soluciones · Propuestas de logo</h1>
+<p class="lead">Basadas en la paleta del sitio (azul #1F4FD8 → teal #0E7490, menta #10B981) y la tipografía Bricolage Grotesque.</p>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1F4FD8"/><stop offset="1" stop-color="#0E7490"/>
+    </linearGradient>
+
+    <!-- A · H-Check: la barra de la H es una palomita (registro verificado / solución lista) -->
+    <symbol id="iso-a" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="16" fill="url(#g)"/>
+      <rect x="15" y="14" width="8" height="36" rx="4" fill="#fff"/>
+      <rect x="41" y="14" width="8" height="36" rx="4" fill="#fff"/>
+      <path d="M21 33 L29 40 L44 24" fill="none" stroke="#34D399" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- B · H-Nodo: la barra es un circuito con nodos (tecnología que conecta) -->
+    <symbol id="iso-b" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="32" fill="url(#g)"/>
+      <rect x="16" y="15" width="7.5" height="34" rx="3.75" fill="#fff"/>
+      <rect x="40.5" y="15" width="7.5" height="34" rx="3.75" fill="#fff"/>
+      <path d="M23 32 H30 L34 27 H40.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="34" cy="27" r="3.6" fill="#34D399"/>
+      <circle cx="30" cy="32" r="2.2" fill="#fff"/>
+    </symbol>
+
+    <!-- C · H-Pulso: H con la barra como pulso/actividad, en contorno -->
+    <symbol id="iso-c" viewBox="0 0 64 64">
+      <rect x="3" y="3" width="58" height="58" rx="18" fill="#fff" stroke="url(#g)" stroke-width="6"/>
+      <path d="M20 16 V48 M44 16 V48" stroke="url(#g)" stroke-width="7" stroke-linecap="round"/>
+      <path d="M20 33 H27 L30 26 L34 39 L37 33 H44" fill="none" stroke="#10B981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="grid">
+  <!-- A -->
+  <section class="card">
+    <header><h2>A · H-Check <span class="tag">Recomendada</span></h2><span>La barra de la H es una palomita: “listo, resuelto, registrado”.</span></header>
+    <div class="row">
+      <div class="cell"><svg class="wm" width="300" height="64" viewBox="0 0 300 64"><use href="#iso-a" width="64" height="64"/><text x="78" y="34" font-size="30" font-weight="800" fill="#0F1E36" letter-spacing="-.6">H-Tech</text><text x="79" y="55" font-size="14" font-weight="600" fill="#52607A" letter-spacing="3" font-family="Instrument Sans">SOLUCIONES</text></svg></div>
+      <div class="cell dark"><svg class="wm" width="300" height="64" viewBox="0 0 300 64"><use href="#iso-a" width="64" height="64"/><text x="78" y="34" font-size="30" font-weight="800" fill="#fff" letter-spacing="-.6">H-Tech</text><text x="79" y="55" font-size="14" font-weight="600" fill="#9AA8BF" letter-spacing="3" font-family="Instrument Sans">SOLUCIONES</text></svg></div>
+      <div class="cell small"><svg width="64" height="64"><use href="#iso-a"/></svg><svg width="32" height="32"><use href="#iso-a"/></svg><svg width="16" height="16"><use href="#iso-a"/></svg></div>
+    </div>
+  </section>
+
+  <!-- B -->
+  <section class="card">
+    <header><h2>B · H-Nodo</h2><span>La barra es un circuito con un nodo menta: tecnología que conecta.</span></header>
+    <div class="row">
+      <div class="cell"><svg class="wm" width="300" height="64" viewBox="0 0 300 64"><use href="#iso-b" width="64" height="64"/><text x="78" y="34" font-size="30" font-weight="800" fill="#0F1E36" letter-spacing="-.6">H-Tech</text><text x="79" y="55" font-size="14" font-weight="600" fill="#52607A" letter-spacing="3" font-family="Instrument Sans">SOLUCIONES</text></svg></div>
+      <div class="cell dark"><svg class="wm" width="300" height="64" viewBox="0 0 300 64"><use href="#iso-b" width="64" height="64"/><text x="78" y="34" font-size="30" font-weight="800" fill="#fff" letter-spacing="-.6">H-Tech</text><text x="79" y="55" font-size="14" font-weight="600" fill="#9AA8BF" letter-spacing="3" font-family="Instrument Sans">SOLUCIONES</text></svg></div>
+      <div class="cell small"><svg width="64" height="64"><use href="#iso-b"/></svg><svg width="32" height="32"><use href="#iso-b"/></svg><svg width="16" height="16"><use href="#iso-b"/></svg></div>
+    </div>
+  </section>
+
+  <!-- C -->
+  <section class="card">
+    <header><h2>C · H-Pulso</h2><span>La barra es un pulso de actividad: tu negocio en movimiento.</span></header>
+    <div class="row">
+      <div class="cell"><svg class="wm" width="300" height="64" viewBox="0 0 300 64"><use href="#iso-c" width="64" height="64"/><text x="78" y="34" font-size="30" font-weight="800" fill="#0F1E36" letter-spacing="-.6">H-Tech</text><text x="79" y="55" font-size="14" font-weight="600" fill="#52607A" letter-spacing="3" font-family="Instrument Sans">SOLUCIONES</text></svg></div>
+      <div class="cell dark"><svg class="wm" width="300" height="64" viewBox="0 0 300 64"><use href="#iso-c" width="64" height="64"/><text x="78" y="34" font-size="30" font-weight="800" fill="#fff" letter-spacing="-.6">H-Tech</text><text x="79" y="55" font-size="14" font-weight="600" fill="#9AA8BF" letter-spacing="3" font-family="Instrument Sans">SOLUCIONES</text></svg></div>
+      <div class="cell small"><svg width="64" height="64"><use href="#iso-c"/></svg><svg width="32" height="32"><use href="#iso-c"/></svg><svg width="16" height="16"><use href="#iso-c"/></svg></div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de horas extra 2026-2030 (dobles y triples) | H-Tech Soluciones</title>
+<meta name="description" content="Calcula cuánto pagar de horas extra según la Ley Federal del Trabajo reformada: horas al doble y al triple con los topes de 2026 a 2030. Gratis y sin registrarte.">
+<link rel="canonical" href="https://h-techsoluciones.com/calculadora-horas-extra/">
+<meta name="theme-color" content="#1F4FD8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="H-Tech Soluciones">
+<meta property="og:url" content="https://h-techsoluciones.com/calculadora-horas-extra/">
+<meta property="og:title" content="Calculadora de horas extra: dobles y triples según la LFT">
+<meta property="og:description" content="Calcula el pago de horas extra con los topes de la reforma laboral, de 2026 a 2030.">
+<meta property="og:image" content="https://h-techsoluciones.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://h-techsoluciones.com/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/animaciones.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculadora de horas extra",
+  "url": "https://h-techsoluciones.com/calculadora-horas-extra/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "es-MX",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "MXN"},
+  "provider": {"@type": "Organization", "name": "H-Tech Soluciones", "url": "https://h-techsoluciones.com/"}
+}
+</script>
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+
+<div class="px hero" id="inicio" style="padding-bottom:10px">
+  <div class="L blob" aria-hidden="true" data-s=".3" style="width:420px;height:420px;background:#9DB7F5;left:-120px;top:40px"></div>
+  <div class="L blob" aria-hidden="true" data-s=".5" style="width:300px;height:300px;background:#7FD8C4;right:-80px;top:200px"></div>
+  <div class="wrap">
+    <header class="top">
+      <a class="logo" href="/" aria-label="H-Tech Soluciones, inicio"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="logo-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F4FD8"/><stop offset="1" stop-color="#0E7490"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#logo-g)"/><rect x="15" y="14" width="8" height="36" rx="4" fill="#fff"/><rect x="41" y="14" width="8" height="36" rx="4" fill="#fff"/><path d="M21 33 L29 40 L44 24" fill="none" stroke="#34D399" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="logo-text">H-Tech<small>Soluciones</small></span></a>
+      <nav aria-label="Principal"><a href="/checador/">Checador</a><a href="/punto-de-venta/">Punto de venta</a><a href="/sitios-web/">Sitios web</a><a href="/#cotiza" class="nav-cta">Cotiza</a></nav>
+    </header>
+    <div style="padding-top:30px">
+      <p class="crumbs"><a href="/">Inicio</a> › Recursos › Calculadora de horas extra</p>
+      <h1>Calculadora de horas extra</h1>
+      <p class="lead">Calcula cuánto pagar por las horas extra de la semana, al doble y al triple, con los topes de la reforma a la Ley Federal del Trabajo de 2026 a 2030. No guardamos ningún dato.</p>
+    </div>
+  </div>
+</div>
+
+<main>
+<section class="block" style="padding-top:10px">
+  <div class="wrap">
+    <div class="hx">
+      <form id="hx" novalidate>
+        <label>Salario diario (MXN)<input id="hx-sal" type="number" min="0" step="0.01" inputmode="decimal" value="400"></label>
+        <label>Tipo de jornada
+          <select id="hx-jor">
+            <option value="8">Diurna (8 horas al día)</option>
+            <option value="7">Nocturna (7 horas al día)</option>
+            <option value="7.5">Mixta (7.5 horas al día)</option>
+          </select>
+        </label>
+        <label>Año
+          <select id="hx-ano">
+            <option value="2026">2026</option>
+            <option value="2027" selected>2027</option>
+            <option value="2028">2028</option>
+            <option value="2029">2029</option>
+            <option value="2030">2030</option>
+          </select>
+        </label>
+        <label>Horas extra trabajadas en la semana<input id="hx-ext" type="number" min="0" step="0.5" inputmode="decimal" value="10"></label>
+      </form>
+
+      <div class="hx-out" aria-live="polite">
+        <p style="color:var(--muted)">Total a pagar por horas extra esta semana</p>
+        <p class="total" id="hx-total">$0.00</p>
+        <dl>
+          <dt>Valor de la hora ordinaria</dt><dd id="hx-hora">$0.00</dd>
+          <dt id="hx-dlab">Horas al doble</dt><dd id="hx-dh">0</dd>
+          <dt>Pago al doble</dt><dd id="hx-dp">$0.00</dd>
+          <dt>Horas al triple</dt><dd id="hx-th">0</dd>
+          <dt>Pago al triple</dt><dd id="hx-tp">$0.00</dd>
+        </dl>
+        <div class="warn" id="hx-warn" hidden></div>
+      </div>
+    </div>
+
+    <div class="article" style="margin-top:40px">
+      <h2>Cómo hacemos el cálculo</h2>
+      <ol>
+        <li><b>Valor de la hora:</b> salario diario entre las horas de la jornada diaria (8 diurna, 7 nocturna o 7.5 mixta, según el artículo 61 de la LFT).</li>
+        <li><b>Horas al doble:</b> se pagan con un 100% más, hasta el tope semanal del año: 9 horas en 2026 y 2027, 10 en 2028, 11 en 2029 y 12 en 2030 (artículo 66 y transitorio cuarto).</li>
+        <li><b>Horas al triple:</b> lo que pase del tope se paga con un 200% más y no puede ser mayor de 4 horas a la semana (artículo 68).</li>
+      </ol>
+      <p>Recuerda también que las horas extra al doble se reparten en <b>máximo 4 horas al día y 4 días a la semana</b>, y que la jornada ordinaria más la extra nunca puede pasar de <b>12 horas en un día</b>.</p>
+      <p>Esta calculadora no considera el ISR, las cuotas del IMSS ni la prima dominical. Úsala como referencia y confirma el monto final con tu contador.</p>
+
+      <div class="cta-box">
+        <h2>Deja de calcular horas a mano</h2>
+        <p>Con nuestro checador de empleados cada entrada y salida queda registrada con hora, ubicación GPS y foto. Sabrás exactamente cuántas horas extra trabajó cada persona. Desde $15 al mes por empleado.</p>
+        <div class="row"><a class="btn mint" href="/checador/#cotiza">Cotizar mi checador</a><a class="btn soft" href="/checador/">Conocer el checador</a></div>
+      </div>
+
+      <h2>Fuentes</h2>
+      <ul class="sources">
+        <li><a href="https://dof.gob.mx/nota_detalle.php?codigo=5786537&amp;fecha=01/05/2026" target="_blank" rel="noopener">Diario Oficial de la Federación, 1 de mayo de 2026. Decreto de reforma a la Ley Federal del Trabajo en materia de reducción de la jornada laboral (artículos 61, 66 y 68, y transitorio cuarto).</a></li>
+      </ul>
+      <p class="disclaimer">Resultado informativo. No sustituye la asesoría de un contador o abogado laboral.</p>
+      <p class="more"><a href="/jornada-40-horas/">Lee la guía de la jornada de 40 horas →</a><br><a href="/registro-de-jornada-2027/">Lee la guía del registro electrónico de jornada →</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+<div class="wrap foot-grid">
+  <div><b>H-Tech Soluciones</b>Checador de empleados, punto de venta y sitios web para PyMEs en México.</div>
+  <div><b>Productos</b><a href="/checador/">Checador de empleados</a><a href="/punto-de-venta/">Punto de venta</a><a href="/sitios-web/">Sitios web</a></div>
+  <div><b>Por giro</b><a href="/checador/restaurantes/">Checador para restaurantes</a><a href="/checador/tiendas-y-sucursales/">Checador para tiendas y sucursales</a><a href="/punto-de-venta/abarrotes/">Punto de venta para abarrotes</a><a href="/punto-de-venta/cafeterias/">Punto de venta para cafeterías</a></div>
+  <div><b>Recursos</b><a href="/registro-de-jornada-2027/">Registro electrónico de jornada 2027</a><a href="/jornada-40-horas/">Jornada laboral de 40 horas</a><a href="/calculadora-horas-extra/">Calculadora de horas extra</a></div>
+  <div class="foot-legal">[Teléfono / WhatsApp] · contacto@htechsoluciones.com.mx<br>Aviso de Privacidad · Términos y Condiciones de Servicio</div>
+</div>
+</footer>
+
+<a class="btn mint fab" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20cotizar%20el%20checador" target="_blank" rel="noopener">💬 Cotizar por WhatsApp</a>
+
+<script>
+/* Calculadora de horas extra. Reglas: LFT arts. 61, 66 y 68, y transitorio cuarto del decreto DOF 01/05/2026.
+   No guarda ni envía ningún dato. */
+(function () {
+  var TOPE_DOBLE = { 2026: 9, 2027: 9, 2028: 10, 2029: 11, 2030: 12 };
+  var MAX_TRIPLE = 4;
+  var $ = function (id) { return document.getElementById(id); };
+  var mx = new Intl.NumberFormat("es-MX", { style: "currency", currency: "MXN" });
+  var num = function (v) { var n = parseFloat(v); return isFinite(n) && n > 0 ? n : 0; };
+
+  function calcular() {
+    var salario = num($("hx-sal").value);
+    var horasDia = parseFloat($("hx-jor").value);
+    var ano = parseInt($("hx-ano").value, 10);
+    var extra = num($("hx-ext").value);
+    var tope = TOPE_DOBLE[ano];
+
+    var hora = salario / horasDia;
+    var dobles = Math.min(extra, tope);
+    var triples = Math.max(extra - tope, 0);
+    var pagoDoble = dobles * hora * 2;
+    var pagoTriple = triples * hora * 3;
+
+    $("hx-hora").textContent = mx.format(hora);
+    $("hx-dlab").textContent = "Horas al doble (tope " + ano + ": " + tope + ")";
+    $("hx-dh").textContent = dobles;
+    $("hx-dp").textContent = mx.format(pagoDoble);
+    $("hx-th").textContent = triples;
+    $("hx-tp").textContent = mx.format(pagoTriple);
+    $("hx-total").textContent = mx.format(pagoDoble + pagoTriple);
+
+    var aviso = $("hx-warn");
+    if (triples > MAX_TRIPLE) {
+      aviso.textContent = "⚠️ Se pasa del máximo legal: el tiempo al triple no puede ser mayor de " + MAX_TRIPLE +
+        " horas a la semana (art. 68 LFT). En " + ano + " el máximo de horas extra es " + (tope + MAX_TRIPLE) + " a la semana.";
+      aviso.hidden = false;
+    } else if (triples > 0) {
+      aviso.textContent = "Ojo: estas horas pasan del tope al doble de " + ano + ", por eso " + triples + " se pagan al triple.";
+      aviso.hidden = false;
+    } else {
+      aviso.hidden = true;
+    }
+  }
+
+  ["hx-sal", "hx-jor", "hx-ano", "hx-ext"].forEach(function (id) {
+    $(id).addEventListener("input", calcular);
+    $(id).addEventListener("change", calcular);
+  });
+  $("hx").addEventListener("submit", function (e) { e.preventDefault(); });
+  calcular();
+})();
+</script>
+<script src="/animaciones.js" defer></script>
+<script src="/app.js" defer></script>
+</body>
+</html>
