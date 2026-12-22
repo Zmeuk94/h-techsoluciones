@@ -261,3 +261,14 @@ footer .wrap{flex-direction:column}
 .fab{padding:13px 18px;font-size:.95rem;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px))}
 }
 @media(max-width:380px){h1{font-size:1.85rem}.logo{font-size:1.2rem}.fab{font-size:.9rem}}
+
+/* Menú desplegable de servicios (sin JavaScript) */
+nav details.svc{position:relative}
+nav details.svc summary{list-style:none;cursor:pointer;color:var(--muted)}
+nav details.svc summary::-webkit-details-marker{display:none}
+nav details.svc summary::after{content:" ▾";font-size:.8em}
+nav details.svc summary:hover,nav details.svc[open] summary{color:var(--ink)}
+nav details.svc .panel{position:absolute;top:calc(100% + 12px);right:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:8px;display:grid;gap:2px;min-width:220px;box-shadow:0 12px 32px rgba(0,0,0,.14);z-index:50}
+nav details.svc .panel a{display:block;padding:9px 12px;border-radius:10px;color:var(--ink);white-space:nowrap}
+nav details.svc .panel a:hover{background:var(--line)}
+nav details.svc .panel a.on{box-shadow:none;font-weight:600;color:var(--lav)}
