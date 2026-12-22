@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cálculo de salarios especiales para guardias | H-Tech Soluciones</title>
-<meta name="description" content="Calcula el pago de los turnos de guardia con sus reglas propias, separadas de la nómina normal, integrado con el checador y la pre-nómina.">
+<meta name="description" content="Calcula el pago de los turnos de guardia con sus propias reglas, separadas de la nómina normal e integradas con el checador y la pre-nómina. Para PyMEs en México.">
 <link rel="canonical" href="https://h-techsoluciones.com/guardias/">
 <meta name="theme-color" content="#1F4FD8">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="H-Tech Soluciones">
 <meta property="og:url" content="https://h-techsoluciones.com/guardias/">
-<meta property="og:title" content="Cálculo de salarios para guardias, con reglas propias">
-<meta property="og:description" content="Calcula el pago de los turnos de guardia con sus reglas propias, separadas de la nómina normal, integrado con el checador y la pre-nómina.">
+<meta property="og:title" content="Pago de guardias con sus propias reglas, sin mezclarlo con la nómina">
+<meta property="og:description" content="Calcula el pago de los turnos de guardia con sus propias reglas, separadas de la nómina normal e integradas con el checador y la pre-nómina. Para PyMEs en México.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:image" content="https://h-techsoluciones.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css?v=3">
 <link rel="stylesheet" href="/animaciones.css">
+<link rel="stylesheet" href="/viz.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,15 +34,85 @@
     {
       "@type": "Service",
       "name": "Cálculo de salarios especiales para guardias",
-      "serviceType": "Cálculo de salarios para guardias",
-      "description": "Cálculo del pago de turnos de guardia con reglas propias, integrado con el checador y la pre-nómina.",
+      "serviceType": "Cálculo de salarios para turnos de guardia",
+      "description": "Cálculo del pago de turnos de guardia con reglas propias, integrado con el checador de empleados y la pre-nómina.",
       "url": "https://h-techsoluciones.com/guardias/",
-      "provider": {"@type": "Organization", "name": "H-Tech Soluciones", "url": "https://h-techsoluciones.com/"},
+      "provider": {
+        "@type": "Organization",
+        "name": "H-Tech Soluciones",
+        "url": "https://h-techsoluciones.com/"
+      },
       "areaServed": "MX"
     },
     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://h-techsoluciones.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Salarios para guardias",
+          "item": "https://h-techsoluciones.com/guardias/"
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
-      "mainEntity": [{"@type": "Question", "name": "¿Puedo usar mis propias reglas de pago?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Las reglas de cada tipo de guardia se definen con tu empresa antes de empezar."}}, {"@type": "Question", "name": "¿Se integra con la pre-nómina?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, el pago de las guardias se suma a la pre-nómina de cada empleado."}}]
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar mis propias reglas de pago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Las reglas de cada tipo de guardia se definen con tu empresa antes de empezar. Te recomendamos validarlas con tu contador o abogado laboral."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las guardias se mezclan con la nómina normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Se calculan por separado y después se integran a la pre-nómina de cada empleado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito el checador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El cálculo usa los registros de entrada y salida del checador, así que conviene usarlos juntos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve para varios tipos de guardia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, cada tipo de guardia puede tener su propia regla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una cotización a la medida, según las reglas que manejes. Te la damos por WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Emiten factura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, todos nuestros servicios pueden facturarse en México."
+          }
+        }
+      ]
     }
   ]
 }
@@ -61,14 +132,27 @@
     </header>
     <div class="grid">
       <div>
-        <span class="hi">🛡️ 🛡️ Guardias · Nuevo</span>
-        <h1>Pago de guardias con <span class="hl">sus propias reglas</span>, separado de la nómina normal.</h1>
-        <p class="lead">Cada turno de guardia se calcula con sus reglas de pago, sin mezclarlo con la jornada normal.</p>
+        <span class="hi">🛡️ Guardias · Nuevo</span>
+        <h1>Cada guardia pagada con <span class="hl">sus propias reglas</span>.</h1>
+        <p class="lead">Los turnos de guardia no se pagan igual que la jornada normal. Los calculamos aparte, con las reglas de tu empresa, y los sumamos a la pre-nómina.</p>
+        <ul class="checks hero-checks"><li><b>Reglas de pago</b> para cada tipo de guardia.</li><li><b>Separado de la nómina normal</b>, sin mezclar conceptos.</li><li><b>Integrado</b> con el checador y la pre-nómina.</li></ul>
         <div class="row">
-          <a class="btn" href="#cotiza">Cotizar</a>
-          <a class="btn soft" href="#que">¿Qué es?</a>
+          <a class="btn" href="#cotiza">Cotizar ahora</a>
+          <a class="btn soft" href="#que">Conocer más</a>
         </div>
       </div>
+      <div class="viz rv" aria-hidden="true">
+  <div class="pill" style="top:-14px;right:-12px">🌙 Turno de guardia</div>
+  <div class="vh"><span>Turnos · Semana 51</span><small>Ejemplo</small></div>
+  <div class="vz-week">
+   <em></em><em>L</em><em>M</em><em>M</em><em>J</em><em>V</em><em>S</em><em>D</em>
+   <span>Ana L.</span><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="g"></i><i></i>
+   <span>Luis P.</span><i class="n"></i><i class="n"></i><i class="g"></i><i class="n"></i><i class="n"></i><i></i><i></i>
+   <span>Marta R.</span><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="g"></i>
+  </div>
+  <div class="vz-legend"><span><i style="background:var(--lav)"></i>Jornada normal</span><span><i style="background:var(--coral)"></i>Guardia</span></div>
+  <div class="vz-calc"><div><b>Guardia nocturna · Sábado</b><br><small style="color:var(--muted)">Regla de guardia aplicada</small></div><span class="chip ok">✓ Calculada</span></div>
+ </div>
     </div>
   </div>
 </div>
@@ -76,44 +160,62 @@
 <main>
 <section class="block" id="que">
   <div class="wrap">
-    <h2 class="rv">¿Qué es el cálculo de guardias?</h2>
-    <p class="lede rv">Los turnos de guardia suelen tener reglas de pago distintas a la jornada normal. Calcularlos a mano es lento y deja espacio para errores que después son difíciles de explicar al empleado.</p><p class="lede rv">Nuestro cálculo aplica las reglas de pago de cada tipo de guardia, las separa de la nómina normal y se integra con el checador y la pre-nómina, para que el pago sea claro tanto para la empresa como para el empleado.</p>
+    <h2 class="rv">¿Qué es el cálculo de salarios especiales para guardias?</h2>
+    <p class="lede rv">Muchas empresas tienen personal que cubre guardias: noches, fines de semana o turnos para atender emergencias. Esos turnos suelen pagarse con reglas distintas a las de la jornada normal, y cuando se calculan a mano junto con todo lo demás, es fácil equivocarse o que el empleado no entienda cómo se llegó a su pago.</p><p class="lede rv">Nuestro servicio define contigo las reglas de pago de cada tipo de guardia y las aplica por separado de la nómina normal. Como el turno se registra en el <a href="/checador/">checador de empleados</a>, el cálculo parte de la entrada y salida reales, y el resultado se integra a la <a href="/pre-nomina/">pre-nómina</a>.</p><p class="lede rv">Las reglas son las de tu empresa: te recomendamos validarlas con tu contador o abogado laboral, y nosotros nos encargamos de que se apliquen de forma consistente.</p>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="wrap">
+    <h2 class="rv">Antes y después</h2>
+    <div class="vs">
+      <div class="rv"><h3>Calculando guardias a mano</h3><ul><li>Las guardias se mezclan con la jornada normal</li><li>Cada encargado aplica las reglas a su manera</li><li>Errores y diferencias entre lo pagado y lo trabajado</li><li>Es difícil explicarle al empleado su pago</li></ul></div>
+      <div class="si rv" style="transition-delay:.1s"><h3>Con el cálculo de H-Tech</h3><ul><li>Cada guardia se calcula con su regla</li><li>Las mismas reglas para todo el equipo</li><li>El cálculo parte del registro real del turno</li><li>Un desglose claro para el empleado y la empresa</li></ul></div>
+    </div>
   </div>
 </section>
 
 <section class="block tight" id="incluye">
   <div class="wrap">
     <h2 class="rv">Lo que incluye</h2>
-    <ul class="checks"><li>Reglas de pago para turnos de guardia</li><li>Se integra con el checador y la pre-nómina</li><li>Cálculo claro para el empleado y para la empresa</li></ul>
+    <div class="bento"><div class="card a rv"><span class="ic" aria-hidden="true">📋</span><h3>Reglas por tipo de guardia</h3><p>Definimos cómo se paga cada tipo de guardia que maneja tu empresa.</p></div><div class="card b rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">🧾</span><h3>Separado de la nómina normal</h3><p>Las guardias no se mezclan con los conceptos de la jornada ordinaria.</p></div><div class="card c rv" style="transition-delay:.2s"><span class="ic" aria-hidden="true">⏱️</span><h3>Registro real del turno</h3><p>El cálculo usa la entrada y salida registradas en el checador.</p></div><div class="card a rv" style="transition-delay:.3s"><span class="ic" aria-hidden="true">🧮</span><h3>Integrado a la pre-nómina</h3><p>El pago de las guardias se suma al cálculo de cada empleado.</p></div><div class="card b rv" style="transition-delay:.0s"><span class="ic" aria-hidden="true">🔍</span><h3>Cálculo claro</h3><p>Un desglose que el empleado y la empresa pueden entender.</p></div><div class="card c rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">⚙️</span><h3>A tu medida</h3><p>Configuramos las reglas según tu operación y tus turnos.</p></div></div>
   </div>
 </section>
 
 <section class="block tight">
   <div class="wrap">
-    <h2 class="rv">Cómo funciona</h2>
-    <div class="steps"><div class="step rv"><i>1</i><div><h3>Definimos las reglas</h3><p>Acordamos cómo se paga cada tipo de guardia en tu empresa.</p></div></div><div class="step rv" style="transition-delay:.1s"><i>2</i><div><h3>Registramos el turno</h3><p>El checador registra la entrada y la salida del turno.</p></div></div><div class="step rv" style="transition-delay:.2s"><i>3</i><div><h3>Calculamos el pago</h3><p>El pago de la guardia se calcula con sus reglas y se integra a la pre-nómina.</p></div></div></div>
+    <h2 class="rv">Cómo trabajamos</h2>
+    <div class="steps"><div class="step rv"><i>1</i><div><h3>Definimos las reglas</h3><p>Acordamos contigo cómo se paga cada tipo de guardia.</p></div></div><div class="step rv" style="transition-delay:.1s"><i>2</i><div><h3>Registramos el turno</h3><p>El checador guarda la entrada y la salida de cada guardia.</p></div></div><div class="step rv" style="transition-delay:.2s"><i>3</i><div><h3>Aplicamos la regla</h3><p>El pago se calcula con la regla correspondiente.</p></div></div><div class="step rv" style="transition-delay:.3s"><i>4</i><div><h3>Se suma a la pre-nómina</h3><p>El resultado se integra al cálculo de cada empleado.</p></div></div></div>
   </div>
 </section>
 
 <section class="band px" aria-label="Para quién es">
   <div class="L blob" aria-hidden="true" data-s=".5" style="width:240px;height:240px;background:#7FD8C4;left:-60px;bottom:-60px;opacity:.35"></div>
   <div class="wrap">
-    <h2 class="rv">Empresas con turnos fuera de la jornada normal</h2>
-    <div class="pts"><div class="rv"><b>Vigilancia y seguridad</b><span>Personal que cubre turnos de guardia nocturnos o de fin de semana.</span></div><div class="rv" style="transition-delay:.1s"><b>Mantenimiento y atención</b><span>Equipos que cubren guardias para atender emergencias.</span></div><div class="rv" style="transition-delay:.2s"><b>Reglas separadas</b><span>Las guardias no se mezclan con la nómina normal de tu equipo.</span></div></div>
-    <p class="rv" style="margin-top:28px"><b>Precio:</b> Cotización a la medida, según las reglas de pago de cada tipo de guardia.</p>
+    <h2 class="rv">Para empresas con turnos fuera de la jornada normal</h2>
+    <div class="pts"><div class="rv"><b>Vigilancia y seguridad</b><span>Personal que cubre noches y fines de semana.</span></div><div class="rv" style="transition-delay:.1s"><b>Mantenimiento y soporte</b><span>Equipos que atienden emergencias fuera de horario.</span></div><div class="rv" style="transition-delay:.2s"><b>Salud, servicios y operación continua</b><span>Negocios que no se detienen y rotan guardias.</span></div></div>
+    <p class="rv" style="margin-top:28px"><b>Precio:</b> cotización a la medida, según las reglas de pago de cada tipo de guardia.</p>
+    <a class="btn mint rv" href="#cotiza" style="margin-top:22px">Quiero mi cotización</a>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="wrap">
+    <h2 class="rv">Se complementa con</h2>
+    <div class="rel"><a class="rv" href="/pre-nomina/"><b>Pre-nómina →</b><span>El cálculo previo a tu nómina con los registros del checador.</span></a><a class="rv" href="/checador/" style="transition-delay:.1s"><b>Checador de empleados →</b><span>Registra cada turno con GPS y foto, desde $15 MXN por usuario al mes.</span></a><a class="rv" href="/calculadora-horas-extra/" style="transition-delay:.2s"><b>Calculadora de horas extra →</b><span>Calcula horas dobles y triples según la ley reformada.</span></a></div>
   </div>
 </section>
 
 <div class="formwrap px" id="cotiza">
   <div class="wrap">
-    <h2 class="rv">Cotiza este servicio</h2>
+    <h2 class="rv">Cotiza el cálculo de guardias</h2>
     <p class="lede rv">Te respondemos por WhatsApp con tu propuesta, sin compromiso.</p>
     <div class="form-box rv">
       <form id="f">
         <label>Nombre<input name="n" required autocomplete="name"></label>
         <label>WhatsApp<input name="t" type="tel" required minlength="10" autocomplete="tel" inputmode="tel" placeholder="10 dígitos"></label>
         <label>¿Cuántos empleados tienes?<input name="e" type="number" min="1" step="1" required inputmode="numeric"></label>
-        <label>¿Qué te interesa?<select name="s" id="sel"><option>Cálculo de salarios especiales para guardias</option><option>Paquete Combinado</option></select></label>
+        <label>¿Qué te interesa?<select name="s" id="sel"><option>Salarios para guardias</option><option>Paquete Combinado</option></select></label>
         <button class="btn" type="submit">Quiero mi cotización</button>
       </form>
       <div class="sent" id="sent" hidden>
@@ -128,22 +230,22 @@
 <section class="block" id="faq">
   <div class="wrap">
     <h2 class="rv">Preguntas frecuentes</h2>
-    <div style="margin-top:24px"><details><summary>¿Puedo usar mis propias reglas de pago?</summary><p>Sí. Las reglas de cada tipo de guardia se definen con tu empresa antes de empezar.</p></details><details><summary>¿Se integra con la pre-nómina?</summary><p>Sí, el pago de las guardias se suma a la pre-nómina de cada empleado.</p></details></div>
+    <div style="margin-top:24px"><details><summary>¿Puedo usar mis propias reglas de pago?</summary><p>Sí. Las reglas de cada tipo de guardia se definen con tu empresa antes de empezar. Te recomendamos validarlas con tu contador o abogado laboral.</p></details><details><summary>¿Las guardias se mezclan con la nómina normal?</summary><p>No. Se calculan por separado y después se integran a la pre-nómina de cada empleado.</p></details><details><summary>¿Necesito el checador?</summary><p>El cálculo usa los registros de entrada y salida del checador, así que conviene usarlos juntos.</p></details><details><summary>¿Sirve para varios tipos de guardia?</summary><p>Sí, cada tipo de guardia puede tener su propia regla.</p></details><details><summary>¿Cuánto cuesta?</summary><p>Es una cotización a la medida, según las reglas que manejes. Te la damos por WhatsApp.</p></details><details><summary>¿Emiten factura?</summary><p>Sí, todos nuestros servicios pueden facturarse en México.</p></details></div>
   </div>
 </section>
 </main>
 
 <footer>
 <div class="wrap foot-grid">
-  <div><b>H-Tech Soluciones</b>Checador de empleados, punto de venta, asesoría contable, Odoo y sitios web para PyMEs en México.</div>
-  <div><b>Productos</b><a href="/checador/">Checador de empleados</a><a href="/punto-de-venta/">Punto de venta</a><a href="/sitios-web/">Sitios web</a><a href="/asesoria-contable/">Asesoría contable</a><a href="/odoo/">Odoo</a></div>
-  <div><b>Por giro</b><a href="/checador/restaurantes/">Checador para restaurantes</a><a href="/checador/tiendas-y-sucursales/">Checador para tiendas y sucursales</a><a href="/punto-de-venta/abarrotes/">Punto de venta para abarrotes</a><a href="/punto-de-venta/cafeterias/">Punto de venta para cafeterías</a></div>
-  <div><b>Recursos</b><a href="/registro-de-jornada-2027/">Registro electrónico de jornada 2027</a><a href="/jornada-40-horas/">Jornada laboral de 40 horas</a><a href="/calculadora-horas-extra/">Calculadora de horas extra</a></div>
+  <div><b>H-Tech Soluciones</b>Herramientas para controlar la operación de tu PyME en México: asistencia, nómina, ventas, contabilidad, presencia digital y seguridad.</div>
+  <div><b>Asistencia y nómina</b><a href="/checador/">Checador de empleados</a><a href="/pre-nomina/">Pre-nómina</a><a href="/guardias/">Salarios para guardias</a></div>
+  <div><b>Operación y contabilidad</b><a href="/punto-de-venta/">Punto de venta</a><a href="/inventarios-codigo-de-barras/">Inventarios con código de barras</a><a href="/odoo/">Odoo</a><a href="/asesoria-contable/">Asesoría contable</a><a href="/sitios-web/">Sitios web</a></div>
+  <div><b>Seguridad y RH</b><a href="/camaras-de-seguridad/">Cámaras de seguridad</a><a href="/reclutamiento/">Reclutamiento y selección</a><a href="/registro-de-jornada-2027/">Registro de jornada 2027</a><a href="/calculadora-horas-extra/">Calculadora de horas extra</a></div>
   <div class="foot-legal">+52 1 56 6727 3196 · contacto@htechsoluciones.com.mx<br>Aviso de Privacidad · Términos y Condiciones de Servicio</div>
 </div>
 </footer>
 
-<a class="btn mint fab" href="https://wa.me/5215667273196?text=Hola%2C%20quiero%20cotizar%20c%C3%A1lculo%20de%20salarios%20especiales%20para%20guardias" target="_blank" rel="noopener">💬 Cotizar por WhatsApp</a>
+<a class="btn mint fab" href="https://wa.me/5215667273196?text=Hola%2C%20quiero%20cotizar%20el%20c%C3%A1lculo%20de%20guardias" target="_blank" rel="noopener">💬 Cotizar por WhatsApp</a>
 
 <script src="/animaciones.js" defer></script>
 <script src="/app.js" defer></script>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reclutamiento y selección de personal para PyMEs | H-Tech Soluciones</title>
-<meta name="description" content="Proceso completo de reclutamiento y selección: perfil de puesto, evaluaciones, entrevista estructurada y reporte para tu decisión de contratación.">
+<meta name="description" content="Reclutamiento y selección de personal con perfil de puesto, filtrado de CV, pruebas de aptitudes, psicométricas y técnicas, entrevista por competencias y reporte final.">
 <link rel="canonical" href="https://h-techsoluciones.com/reclutamiento/">
 <meta name="theme-color" content="#1F4FD8">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="H-Tech Soluciones">
 <meta property="og:url" content="https://h-techsoluciones.com/reclutamiento/">
 <meta property="og:title" content="Reclutamiento y selección de personal con criterios objetivos">
-<meta property="og:description" content="Proceso completo de reclutamiento y selección: perfil de puesto, evaluaciones, entrevista estructurada y reporte para tu decisión de contratación.">
+<meta property="og:description" content="Reclutamiento y selección de personal con perfil de puesto, filtrado de CV, pruebas de aptitudes, psicométricas y técnicas, entrevista por competencias y reporte final.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:image" content="https://h-techsoluciones.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css?v=3">
 <link rel="stylesheet" href="/animaciones.css">
+<link rel="stylesheet" href="/viz.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,15 +34,85 @@
     {
       "@type": "Service",
       "name": "Reclutamiento y selección de personal para PyMEs",
-      "serviceType": "Reclutamiento y selección",
-      "description": "Proceso de reclutamiento y selección de personal con perfil de puesto, evaluaciones, entrevista estructurada y reporte.",
+      "serviceType": "Reclutamiento y selección de personal",
+      "description": "Proceso completo de reclutamiento y selección: perfil de puesto, filtrado de CV, evaluaciones, entrevista estructurada y reporte para la decisión de contratación.",
       "url": "https://h-techsoluciones.com/reclutamiento/",
-      "provider": {"@type": "Organization", "name": "H-Tech Soluciones", "url": "https://h-techsoluciones.com/"},
+      "provider": {
+        "@type": "Organization",
+        "name": "H-Tech Soluciones",
+        "url": "https://h-techsoluciones.com/"
+      },
       "areaServed": "MX"
     },
     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://h-techsoluciones.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reclutamiento y selección",
+          "item": "https://h-techsoluciones.com/reclutamiento/"
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
-      "mainEntity": [{"@type": "Question", "name": "¿Qué necesito para empezar?", "acceptedAnswer": {"@type": "Answer", "text": "Solo la descripción general del puesto. Levantamos el perfil completo con tu equipo."}}, {"@type": "Question", "name": "¿Qué pruebas aplican?", "acceptedAnswer": {"@type": "Answer", "text": "Aptitudes, personalidad y pruebas técnicas o situacionales, según el puesto."}}]
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué necesito para empezar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo una descripción general del puesto. Levantamos el perfil completo y las competencias contigo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pruebas aplican?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evaluación de aptitudes (razonamiento lógico, numérico y verbal), pruebas psicométricas de personalidad y ajuste persona-puesto, y pruebas técnicas o situacionales diseñadas para el puesto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Quién toma la decisión final?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tú. Te entregamos un reporte de evaluación de los finalistas para que decidas con información clara."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Pueden cubrir varias vacantes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La cotización depende del número de puestos y de las pruebas que se apliquen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una cotización a la medida, según el número de puestos y pruebas. Te la damos por WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Emiten factura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, todos nuestros servicios pueden facturarse en México."
+          }
+        }
+      ]
     }
   ]
 }
@@ -61,14 +132,26 @@
     </header>
     <div class="grid">
       <div>
-        <span class="hi">👥 👥 Reclutamiento · Nuevo</span>
-        <h1>Reclutamiento y selección <span class="hl">con criterios objetivos</span>, para contratar mejor.</h1>
-        <p class="lead">Encontramos, evaluamos y seleccionamos al candidato que cubre el perfil del puesto, con un reporte para tu decisión.</p>
+        <span class="hi">👥 Reclutamiento · Nuevo</span>
+        <h1>Contrata a la persona correcta con <span class="hl">criterios objetivos</span>.</h1>
+        <p class="lead">Encontramos, evaluamos y seleccionamos al candidato que cubre el perfil del puesto, y te entregamos un reporte para que decidas con evidencia.</p>
+        <ul class="checks hero-checks"><li><b>Perfil de puesto</b> y competencias definidas contigo.</li><li><b>Pruebas de aptitudes, personalidad y técnicas</b>.</li><li><b>Reporte de evaluación</b> para tu decisión.</li></ul>
         <div class="row">
-          <a class="btn" href="#cotiza">Cotizar</a>
-          <a class="btn soft" href="#que">¿Qué es?</a>
+          <a class="btn" href="#cotiza">Cotizar ahora</a>
+          <a class="btn soft" href="#que">Conocer más</a>
         </div>
       </div>
+      <div class="viz rv" aria-hidden="true">
+  <div class="pill" style="top:-14px;right:-12px;background:var(--mint);color:var(--on-mint)">📄 Reporte listo</div>
+  <div class="vh"><span>Vacante: Auxiliar administrativo</span><small>Ejemplo</small></div>
+  <div class="vz-fun">
+   <div><span>CV recibidos</span><i style="--w:100%"></i><b>48</b></div>
+   <div><span>Cubren el perfil</span><i style="--w:40%"></i><b>19</b></div>
+   <div><span>Evaluados</span><i style="--w:18%"></i><b>8</b></div>
+   <div><span>Finalistas</span><i style="--w:7%"></i><b>3</b></div>
+  </div>
+  <div class="vz-cand"><div class="vz-ring"><b>92%</b></div><div><b>Candidata finalista</b><small>Ajuste persona-puesto</small><small>Aptitudes ✓ · Técnica ✓ · Entrevista ✓</small></div></div>
+ </div>
     </div>
   </div>
 </div>
@@ -76,44 +159,62 @@
 <main>
 <section class="block" id="que">
   <div class="wrap">
-    <h2 class="rv">¿Qué incluye el proceso?</h2>
-    <p class="lede rv">Contratar a la persona equivocada es caro. Nuestro proceso se basa en el perfil del puesto y en criterios objetivos, para que la decisión se apoye en evidencia y no solo en la primera impresión.</p><p class="lede rv">Empezamos por definir qué necesita el puesto, filtramos candidatos contra ese perfil, aplicamos evaluaciones y te entregamos un reporte para que decidas con información clara.</p>
-  </div>
-</section>
-
-<section class="block tight" id="incluye">
-  <div class="wrap">
-    <h2 class="rv">Lo que incluye</h2>
-    <ul class="checks"><li>Levantamiento del perfil de puesto y definición de competencias</li><li>Revisión y filtrado de CV contra el perfil de puesto</li><li>Evaluación de aptitudes: razonamiento lógico, numérico y verbal</li><li>Pruebas psicométricas de personalidad y ajuste persona-puesto</li><li>Pruebas técnicas y situacionales diseñadas a la medida del puesto</li><li>Entrevista estructurada por competencias</li><li>Reporte de evaluación para la decisión de contratación</li></ul>
+    <h2 class="rv">Un proceso de selección basado en el puesto, no en la intuición</h2>
+    <p class="lede rv">Una mala contratación cuesta tiempo, dinero y desgaste para el equipo. Nuestro proceso parte de lo que el puesto realmente necesita y evalúa a cada candidato con los mismos criterios, para que la decisión se apoye en evidencia y no solo en la impresión de una entrevista.</p><p class="lede rv">Primero levantamos contigo el perfil del puesto y las competencias que importan. Después filtramos los CV contra ese perfil, aplicamos evaluaciones de aptitudes, pruebas psicométricas y pruebas técnicas o situacionales diseñadas para el puesto, y hacemos una entrevista estructurada por competencias.</p><p class="lede rv">Al final recibes un reporte de evaluación con los resultados de cada finalista, para que tomes la decisión de contratación con información clara.</p>
   </div>
 </section>
 
 <section class="block tight">
   <div class="wrap">
-    <h2 class="rv">Cómo funciona</h2>
-    <div class="steps"><div class="step rv"><i>1</i><div><h3>Definimos el perfil</h3><p>Levantamos el perfil del puesto y las competencias que se necesitan.</p></div></div><div class="step rv" style="transition-delay:.1s"><i>2</i><div><h3>Filtramos y evaluamos</h3><p>Revisamos los CV contra el perfil y aplicamos las pruebas diseñadas para el puesto.</p></div></div><div class="step rv" style="transition-delay:.2s"><i>3</i><div><h3>Entrevista y reporte</h3><p>Hacemos una entrevista estructurada y te entregamos el reporte para tu decisión.</p></div></div></div>
+    <h2 class="rv">Antes y después</h2>
+    <div class="vs">
+      <div class="rv"><h3>Contratando sin un proceso</h3><ul><li>Decisiones basadas en la primera impresión</li><li>Cada candidato se evalúa de forma distinta</li><li>Pocas pruebas sobre lo que el puesto realmente pide</li><li>Rotación y recontrataciones</li></ul></div>
+      <div class="si rv" style="transition-delay:.1s"><h3>Con el proceso de H-Tech</h3><ul><li>Un perfil de puesto claro desde el inicio</li><li>Mismos criterios para todos los candidatos</li><li>Pruebas diseñadas para el puesto</li><li>Un reporte que respalda tu decisión</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="block tight" id="incluye">
+  <div class="wrap">
+    <h2 class="rv">Lo que incluye el proceso</h2>
+    <div class="bento"><div class="card a rv"><span class="ic" aria-hidden="true">🎯</span><h3>Perfil de puesto</h3><p>Levantamiento del perfil y definición de las competencias que necesita el puesto.</p></div><div class="card b rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">📄</span><h3>Filtrado de CV</h3><p>Revisión de cada CV contra el perfil de puesto.</p></div><div class="card c rv" style="transition-delay:.2s"><span class="ic" aria-hidden="true">🧠</span><h3>Evaluación de aptitudes</h3><p>Razonamiento lógico, numérico y verbal.</p></div><div class="card a rv" style="transition-delay:.3s"><span class="ic" aria-hidden="true">🧩</span><h3>Pruebas psicométricas</h3><p>Personalidad y ajuste persona-puesto.</p></div><div class="card b rv" style="transition-delay:.0s"><span class="ic" aria-hidden="true">🛠️</span><h3>Pruebas técnicas y situacionales</h3><p>Diseñadas a la medida del puesto que vas a cubrir.</p></div><div class="card c rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">🗣️</span><h3>Entrevista y reporte</h3><p>Entrevista estructurada por competencias y reporte de evaluación para tu decisión.</p></div></div>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="wrap">
+    <h2 class="rv">Cómo trabajamos</h2>
+    <div class="steps"><div class="step rv"><i>1</i><div><h3>Perfil del puesto</h3><p>Definimos contigo el perfil y las competencias necesarias.</p></div></div><div class="step rv" style="transition-delay:.1s"><i>2</i><div><h3>Filtrado</h3><p>Revisamos los CV contra el perfil de puesto.</p></div></div><div class="step rv" style="transition-delay:.2s"><i>3</i><div><h3>Evaluaciones</h3><p>Aplicamos pruebas de aptitudes, psicométricas y técnicas.</p></div></div><div class="step rv" style="transition-delay:.3s"><i>4</i><div><h3>Entrevista y reporte</h3><p>Entrevista por competencias y reporte para tu decisión.</p></div></div></div>
   </div>
 </section>
 
 <section class="band px" aria-label="Para quién es">
   <div class="L blob" aria-hidden="true" data-s=".5" style="width:240px;height:240px;background:#7FD8C4;left:-60px;bottom:-60px;opacity:.35"></div>
   <div class="wrap">
-    <h2 class="rv">Empresas que están contratando y quieren decidir con evidencia</h2>
-    <div class="pts"><div class="rv"><b>Criterios objetivos</b><span>Cada candidato se evalúa con los mismos criterios del puesto.</span></div><div class="rv" style="transition-delay:.1s"><b>Reporte para decidir</b><span>Recibes un reporte claro para tomar la decisión de contratación.</span></div><div class="rv" style="transition-delay:.2s"><b>A la medida del puesto</b><span>Las pruebas técnicas y situacionales se diseñan para cada puesto.</span></div></div>
-    <p class="rv" style="margin-top:28px"><b>Precio:</b> Cotización a la medida, según el número de puestos y las pruebas que necesites.</p>
+    <h2 class="rv">Para empresas que están contratando y quieren decidir con evidencia</h2>
+    <div class="pts"><div class="rv"><b>PyMEs sin área de RH</b><span>Te damos un proceso profesional sin tener que armar un equipo.</span></div><div class="rv" style="transition-delay:.1s"><b>Puestos clave</b><span>Cuando una mala contratación sale cara para el negocio.</span></div><div class="rv" style="transition-delay:.2s"><b>Varias vacantes</b><span>Cotizamos según el número de puestos y pruebas.</span></div></div>
+    <p class="rv" style="margin-top:28px"><b>Precio:</b> cotización a la medida, según el número de puestos y las pruebas que necesites.</p>
+    <a class="btn mint rv" href="#cotiza" style="margin-top:22px">Quiero mi cotización</a>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="wrap">
+    <h2 class="rv">Se complementa con</h2>
+    <div class="rel"><a class="rv" href="/checador/"><b>Checador de empleados →</b><span>Controla la asistencia de tu nuevo equipo desde el primer día.</span></a><a class="rv" href="/pre-nomina/" style="transition-delay:.1s"><b>Pre-nómina →</b><span>Calcula la pre-nómina con los registros del checador.</span></a><a class="rv" href="/asesoria-contable/" style="transition-delay:.2s"><b>Asesoría contable →</b><span>Mantén tus obligaciones fiscales en orden mientras creces.</span></a></div>
   </div>
 </section>
 
 <div class="formwrap px" id="cotiza">
   <div class="wrap">
-    <h2 class="rv">Cotiza este servicio</h2>
+    <h2 class="rv">Cotiza tu proceso de reclutamiento</h2>
     <p class="lede rv">Te respondemos por WhatsApp con tu propuesta, sin compromiso.</p>
     <div class="form-box rv">
       <form id="f">
         <label>Nombre<input name="n" required autocomplete="name"></label>
         <label>WhatsApp<input name="t" type="tel" required minlength="10" autocomplete="tel" inputmode="tel" placeholder="10 dígitos"></label>
         <label>¿Cuántos empleados tienes?<input name="e" type="number" min="1" step="1" required inputmode="numeric"></label>
-        <label>¿Qué te interesa?<select name="s" id="sel"><option>Reclutamiento y selección de personal</option><option>Paquete Combinado</option></select></label>
+        <label>¿Qué te interesa?<select name="s" id="sel"><option>Reclutamiento y selección</option><option>Paquete Combinado</option></select></label>
         <button class="btn" type="submit">Quiero mi cotización</button>
       </form>
       <div class="sent" id="sent" hidden>
@@ -128,17 +229,17 @@
 <section class="block" id="faq">
   <div class="wrap">
     <h2 class="rv">Preguntas frecuentes</h2>
-    <div style="margin-top:24px"><details><summary>¿Qué necesito para empezar?</summary><p>Solo la descripción general del puesto. Levantamos el perfil completo con tu equipo.</p></details><details><summary>¿Qué pruebas aplican?</summary><p>Aptitudes, personalidad y pruebas técnicas o situacionales, según el puesto.</p></details></div>
+    <div style="margin-top:24px"><details><summary>¿Qué necesito para empezar?</summary><p>Solo una descripción general del puesto. Levantamos el perfil completo y las competencias contigo.</p></details><details><summary>¿Qué pruebas aplican?</summary><p>Evaluación de aptitudes (razonamiento lógico, numérico y verbal), pruebas psicométricas de personalidad y ajuste persona-puesto, y pruebas técnicas o situacionales diseñadas para el puesto.</p></details><details><summary>¿Quién toma la decisión final?</summary><p>Tú. Te entregamos un reporte de evaluación de los finalistas para que decidas con información clara.</p></details><details><summary>¿Pueden cubrir varias vacantes?</summary><p>Sí. La cotización depende del número de puestos y de las pruebas que se apliquen.</p></details><details><summary>¿Cuánto cuesta?</summary><p>Es una cotización a la medida, según el número de puestos y pruebas. Te la damos por WhatsApp.</p></details><details><summary>¿Emiten factura?</summary><p>Sí, todos nuestros servicios pueden facturarse en México.</p></details></div>
   </div>
 </section>
 </main>
 
 <footer>
 <div class="wrap foot-grid">
-  <div><b>H-Tech Soluciones</b>Checador de empleados, punto de venta, asesoría contable, Odoo y sitios web para PyMEs en México.</div>
-  <div><b>Productos</b><a href="/checador/">Checador de empleados</a><a href="/punto-de-venta/">Punto de venta</a><a href="/sitios-web/">Sitios web</a><a href="/asesoria-contable/">Asesoría contable</a><a href="/odoo/">Odoo</a></div>
-  <div><b>Por giro</b><a href="/checador/restaurantes/">Checador para restaurantes</a><a href="/checador/tiendas-y-sucursales/">Checador para tiendas y sucursales</a><a href="/punto-de-venta/abarrotes/">Punto de venta para abarrotes</a><a href="/punto-de-venta/cafeterias/">Punto de venta para cafeterías</a></div>
-  <div><b>Recursos</b><a href="/registro-de-jornada-2027/">Registro electrónico de jornada 2027</a><a href="/jornada-40-horas/">Jornada laboral de 40 horas</a><a href="/calculadora-horas-extra/">Calculadora de horas extra</a></div>
+  <div><b>H-Tech Soluciones</b>Herramientas para controlar la operación de tu PyME en México: asistencia, nómina, ventas, contabilidad, presencia digital y seguridad.</div>
+  <div><b>Asistencia y nómina</b><a href="/checador/">Checador de empleados</a><a href="/pre-nomina/">Pre-nómina</a><a href="/guardias/">Salarios para guardias</a></div>
+  <div><b>Operación y contabilidad</b><a href="/punto-de-venta/">Punto de venta</a><a href="/inventarios-codigo-de-barras/">Inventarios con código de barras</a><a href="/odoo/">Odoo</a><a href="/asesoria-contable/">Asesoría contable</a><a href="/sitios-web/">Sitios web</a></div>
+  <div><b>Seguridad y RH</b><a href="/camaras-de-seguridad/">Cámaras de seguridad</a><a href="/reclutamiento/">Reclutamiento y selección</a><a href="/registro-de-jornada-2027/">Registro de jornada 2027</a><a href="/calculadora-horas-extra/">Calculadora de horas extra</a></div>
   <div class="foot-legal">+52 1 56 6727 3196 · contacto@htechsoluciones.com.mx<br>Aviso de Privacidad · Términos y Condiciones de Servicio</div>
 </div>
 </footer>

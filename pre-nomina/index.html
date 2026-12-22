@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pre-nómina conectada al checador de empleados | H-Tech Soluciones</title>
-<meta name="description" content="Calcula la pre-nómina de cada empleado con los registros del checador, sin capturar horas a mano. Menos errores y menos tiempo en nómina para tu PyME.">
+<meta name="description" content="Calcula la pre-nómina de cada empleado con las entradas y salidas del checador, sin capturar horas a mano. Menos errores y menos tiempo para tu PyME en México.">
 <link rel="canonical" href="https://h-techsoluciones.com/pre-nomina/">
 <meta name="theme-color" content="#1F4FD8">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="H-Tech Soluciones">
 <meta property="og:url" content="https://h-techsoluciones.com/pre-nomina/">
-<meta property="og:title" content="Pre-nómina conectada al checador: menos captura y menos errores">
-<meta property="og:description" content="Calcula la pre-nómina de cada empleado con los registros del checador, sin capturar horas a mano. Menos errores y menos tiempo en nómina para tu PyME.">
+<meta property="og:title" content="Pre-nómina conectada al checador: menos captura, menos errores">
+<meta property="og:description" content="Calcula la pre-nómina de cada empleado con las entradas y salidas del checador, sin capturar horas a mano. Menos errores y menos tiempo para tu PyME en México.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:image" content="https://h-techsoluciones.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css?v=3">
 <link rel="stylesheet" href="/animaciones.css">
+<link rel="stylesheet" href="/viz.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,15 +34,85 @@
     {
       "@type": "Service",
       "name": "Pre-nómina conectada al checador de empleados",
-      "serviceType": "Pre-nómina",
-      "description": "Cálculo de la pre-nómina de cada empleado a partir de los registros de entradas y salidas del checador.",
+      "serviceType": "Cálculo de pre-nómina",
+      "description": "Cálculo de la pre-nómina de cada empleado a partir de los registros de entradas y salidas del checador digital.",
       "url": "https://h-techsoluciones.com/pre-nomina/",
-      "provider": {"@type": "Organization", "name": "H-Tech Soluciones", "url": "https://h-techsoluciones.com/"},
+      "provider": {
+        "@type": "Organization",
+        "name": "H-Tech Soluciones",
+        "url": "https://h-techsoluciones.com/"
+      },
       "areaServed": "MX"
     },
     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://h-techsoluciones.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pre-nómina",
+          "item": "https://h-techsoluciones.com/pre-nomina/"
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
-      "mainEntity": [{"@type": "Question", "name": "¿Necesito el checador para usar la pre-nómina?", "acceptedAnswer": {"@type": "Answer", "text": "La pre-nómina se alimenta de los registros del checador. Si tu equipo aún no checa con él, te ayudamos a comenzar."}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "Es una cotización a la medida. Te la damos por WhatsApp según tu número de empleados y tus reglas de pago."}}]
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre pre-nómina y nómina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La pre-nómina es el cálculo previo: las horas trabajadas de cada empleado en el periodo. La nómina es el pago final con todos sus conceptos. La pre-nómina te deja esa base lista y revisada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito el checador para usar la pre-nómina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, la pre-nómina se alimenta de los registros del checador. Si tu equipo aún no lo usa, te ayudamos a empezar; cuesta $15 MXN por usuario al mes más una activación inicial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve si tengo empleados en varias sucursales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Todas las sucursales registran en la misma cuenta del checador, así que el cálculo sale de un solo lugar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo incluir los turnos de guardia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El cálculo de salarios para guardias se integra con la pre-nómina."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una cotización a la medida, según tu número de empleados y la forma de cálculo. Te la damos por WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Emiten factura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, todos nuestros servicios pueden facturarse en México."
+          }
+        }
+      ]
     }
   ]
 }
@@ -61,14 +132,25 @@
     </header>
     <div class="grid">
       <div>
-        <span class="hi">🧮 🧮 Pre-nómina · Nuevo</span>
-        <h1>Calcula la pre-nómina con <span class="hl">tus registros de asistencia</span>, sin capturar horas a mano.</h1>
-        <p class="lead">Usa las entradas y salidas que ya registra el checador para calcular la pre-nómina de cada empleado.</p>
+        <span class="hi">🧮 Pre-nómina · Nuevo</span>
+        <h1>Tu pre-nómina lista con los <span class="hl">registros del checador</span>.</h1>
+        <p class="lead">Deja de capturar horas a mano. Las entradas y salidas que tu equipo ya registra se convierten en el cálculo previo a tu nómina.</p>
+        <ul class="checks hero-checks"><li><b>Horas trabajadas</b> calculadas desde el checador.</li><li><b>Menos captura manual</b> y menos errores.</li><li><b>Revisión antes de pagar</b>, con cada registro a la mano.</li></ul>
         <div class="row">
-          <a class="btn" href="#cotiza">Cotizar</a>
-          <a class="btn soft" href="#que">¿Qué es?</a>
+          <a class="btn" href="#cotiza">Cotizar ahora</a>
+          <a class="btn soft" href="#que">Conocer más</a>
         </div>
       </div>
+      <div class="viz rv" aria-hidden="true">
+  <div class="pill" style="top:-14px;right:-12px">⏱️ Desde el checador</div>
+  <div class="vh"><span>Pre-nómina · Semana 51</span><span class="chip ok">✓ Calculada</span></div>
+  <div class="vz-row" style="border-top:0;color:var(--muted);font-size:.78rem"><span>Empleado</span><span>Horas registradas</span><b>Total</b></div>
+  <div class="vz-row"><span>Ana L.</span><div class="vz-bar"><i style="--w:96%"></i></div><b>48.0 h</b></div>
+  <div class="vz-row"><span>Luis P.</span><div class="vz-bar"><i style="--w:88%"></i></div><b>44.5 h</b></div>
+  <div class="vz-row"><span>Marta R.</span><div class="vz-bar"><i style="--w:80%"></i></div><b>40.0 h</b></div>
+  <div class="vz-row"><span>Jorge S.</span><div class="vz-bar"><i style="--w:70%"></i></div><b>35.0 h</b></div>
+  <div class="vz-total"><span>Sin captura manual</span><span style="color:var(--mint)">4 de 4 listos</span></div>
+ </div>
     </div>
   </div>
 </div>
@@ -76,44 +158,62 @@
 <main>
 <section class="block" id="que">
   <div class="wrap">
-    <h2 class="rv">¿Qué es la pre-nómina?</h2>
-    <p class="lede rv">La pre-nómina es el cálculo previo al pago de tu nómina: las horas trabajadas de cada empleado y los conceptos que se derivan de ellas. Normalmente se arma capturando horas a mano, y ahí se generan la mayoría de los errores.</p><p class="lede rv">Nuestra pre-nómina toma directamente las entradas y salidas registradas en el checador de empleados, así que el cálculo sale de datos que ya existen, con fecha, hora, ubicación y foto.</p>
+    <h2 class="rv">¿Qué es la pre-nómina y por qué conectarla al checador?</h2>
+    <p class="lede rv">La pre-nómina es el cálculo que haces antes de pagar: cuántas horas trabajó cada persona en el periodo y lo que se deriva de ellas. En muchas PyMEs se arma pasando a una hoja de cálculo lo que dice el reloj checador o las listas de asistencia, y ahí es donde aparecen la mayoría de los errores.</p><p class="lede rv">Nuestro servicio toma directamente las entradas y salidas registradas en el <a href="/checador/">checador de empleados</a>, con su fecha, hora, ubicación y foto. Como el cálculo sale de datos que ya existen, no hay que volver a capturarlos, y cada cifra se puede rastrear hasta el registro que la originó.</p><p class="lede rv">Es una solución a la medida: revisamos cómo calculas hoy y configuramos el proceso para que el resultado te sirva de base para tu nómina.</p>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="wrap">
+    <h2 class="rv">Antes y después</h2>
+    <div class="vs">
+      <div class="rv"><h3>Sin pre-nómina conectada</h3><ul><li>Capturas a mano las horas de cada empleado</li><li>Errores de dedo que terminan en pagos de más o de menos</li><li>Horas de trabajo administrativo cada periodo</li><li>Aclaraciones difíciles cuando un empleado pregunta por su pago</li></ul></div>
+      <div class="si rv" style="transition-delay:.1s"><h3>Con la pre-nómina de H-Tech</h3><ul><li>Las horas salen de los registros del checador</li><li>Menos captura y menos errores</li><li>El cálculo previo está listo en menos tiempo</li><li>Cada cifra tiene su registro con fecha, hora, ubicación y foto</li></ul></div>
+    </div>
   </div>
 </section>
 
 <section class="block tight" id="incluye">
   <div class="wrap">
     <h2 class="rv">Lo que incluye</h2>
-    <ul class="checks"><li>Usa las entradas y salidas del checador para calcular horas trabajadas</li><li>Reduce la captura manual y los errores</li><li>Pensado para trabajar junto con el checador de empleados</li></ul>
+    <div class="bento"><div class="card a rv"><span class="ic" aria-hidden="true">⏱️</span><h3>Horas desde el checador</h3><p>Usamos las entradas y salidas del checador para calcular las horas trabajadas de cada empleado.</p></div><div class="card b rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">✍️</span><h3>Menos captura manual</h3><p>Dejas de pasar datos de una lista a una hoja de cálculo cada periodo.</p></div><div class="card c rv" style="transition-delay:.2s"><span class="ic" aria-hidden="true">🎯</span><h3>Menos errores</h3><p>Al no recapturar, desaparecen los errores de dedo en el cálculo.</p></div><div class="card a rv" style="transition-delay:.3s"><span class="ic" aria-hidden="true">🔎</span><h3>Trazabilidad</h3><p>Cada resultado se puede revisar contra el registro original del checador.</p></div><div class="card b rv" style="transition-delay:.0s"><span class="ic" aria-hidden="true">🛡️</span><h3>Integración con guardias</h3><p>Si tienes turnos de guardia, su pago especial se suma al cálculo.</p></div><div class="card c rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">⚙️</span><h3>Configuración a tu medida</h3><p>Ajustamos el proceso a la forma en que tu empresa calcula la nómina.</p></div></div>
   </div>
 </section>
 
 <section class="block tight">
   <div class="wrap">
-    <h2 class="rv">Cómo funciona</h2>
-    <div class="steps"><div class="step rv"><i>1</i><div><h3>Los empleados checan</h3><p>Registran su entrada y su salida desde el celular con el checador.</p></div></div><div class="step rv" style="transition-delay:.1s"><i>2</i><div><h3>Calculamos las horas</h3><p>La pre-nómina toma esos registros y calcula las horas trabajadas de cada persona.</p></div></div><div class="step rv" style="transition-delay:.2s"><i>3</i><div><h3>Revisas y pagas</h3><p>Revisas el resultado antes de pagar, sin haber capturado nada a mano.</p></div></div></div>
+    <h2 class="rv">Cómo trabajamos</h2>
+    <div class="steps"><div class="step rv"><i>1</i><div><h3>Revisamos tu proceso</h3><p>Conocemos cómo calculas hoy la nómina y qué periodos manejas.</p></div></div><div class="step rv" style="transition-delay:.1s"><i>2</i><div><h3>Conectamos el checador</h3><p>Usamos los registros de entradas y salidas de tu equipo como fuente.</p></div></div><div class="step rv" style="transition-delay:.2s"><i>3</i><div><h3>Calculamos el periodo</h3><p>La pre-nómina se arma con las horas trabajadas de cada persona.</p></div></div><div class="step rv" style="transition-delay:.3s"><i>4</i><div><h3>Revisas y pagas</h3><p>Validas el resultado antes de pasar a tu nómina.</p></div></div></div>
   </div>
 </section>
 
 <section class="band px" aria-label="Para quién es">
   <div class="L blob" aria-hidden="true" data-s=".5" style="width:240px;height:240px;background:#7FD8C4;left:-60px;bottom:-60px;opacity:.35"></div>
   <div class="wrap">
-    <h2 class="rv">Empresas que hoy arman la nómina con hojas de cálculo</h2>
-    <div class="pts"><div class="rv"><b>Menos captura</b><span>Las horas vienen del checador, no de una hoja de cálculo.</span></div><div class="rv" style="transition-delay:.1s"><b>Menos errores</b><span>Cada cifra sale de un registro con fecha, hora, ubicación y foto.</span></div><div class="rv" style="transition-delay:.2s"><b>Trabaja con el checador</b><span>Se integra con el checador de empleados y con la pre-nómina de guardias.</span></div></div>
-    <p class="rv" style="margin-top:28px"><b>Precio:</b> Cotización a la medida, según el número de empleados y las reglas de pago de tu empresa.</p>
+    <h2 class="rv">Ideal para empresas que hoy arman la nómina en hojas de cálculo</h2>
+    <div class="pts"><div class="rv"><b>Equipos con varios turnos</b><span>Cuando cada persona tiene horarios distintos y contarlos a mano toma tiempo.</span></div><div class="rv" style="transition-delay:.1s"><b>Varias sucursales</b><span>Todas las sucursales registran en el checador y el cálculo sale de un solo lugar.</span></div><div class="rv" style="transition-delay:.2s"><b>Crecimiento</b><span>Cada empleado nuevo no significa más trabajo de captura.</span></div></div>
+    <p class="rv" style="margin-top:28px"><b>Precio:</b> cotización a la medida, según el número de empleados y la forma de cálculo de tu empresa.</p>
+    <a class="btn mint rv" href="#cotiza" style="margin-top:22px">Quiero mi cotización</a>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="wrap">
+    <h2 class="rv">Se complementa con</h2>
+    <div class="rel"><a class="rv" href="/checador/"><b>Checador de empleados →</b><span>La fuente de los registros: entradas y salidas con GPS y foto, desde $15 MXN por usuario al mes.</span></a><a class="rv" href="/guardias/" style="transition-delay:.1s"><b>Salarios para guardias →</b><span>Calcula el pago especial de los turnos de guardia y súmalo a la pre-nómina.</span></a><a class="rv" href="/asesoria-contable/" style="transition-delay:.2s"><b>Asesoría contable →</b><span>Acompañamiento para que tus números y obligaciones fiscales estén en orden.</span></a></div>
   </div>
 </section>
 
 <div class="formwrap px" id="cotiza">
   <div class="wrap">
-    <h2 class="rv">Cotiza este servicio</h2>
+    <h2 class="rv">Cotiza tu pre-nómina</h2>
     <p class="lede rv">Te respondemos por WhatsApp con tu propuesta, sin compromiso.</p>
     <div class="form-box rv">
       <form id="f">
         <label>Nombre<input name="n" required autocomplete="name"></label>
         <label>WhatsApp<input name="t" type="tel" required minlength="10" autocomplete="tel" inputmode="tel" placeholder="10 dígitos"></label>
         <label>¿Cuántos empleados tienes?<input name="e" type="number" min="1" step="1" required inputmode="numeric"></label>
-        <label>¿Qué te interesa?<select name="s" id="sel"><option>Pre-nómina conectada al checador</option><option>Paquete Combinado</option></select></label>
+        <label>¿Qué te interesa?<select name="s" id="sel"><option>Pre-nómina</option><option>Paquete Combinado</option></select></label>
         <button class="btn" type="submit">Quiero mi cotización</button>
       </form>
       <div class="sent" id="sent" hidden>
@@ -128,22 +228,22 @@
 <section class="block" id="faq">
   <div class="wrap">
     <h2 class="rv">Preguntas frecuentes</h2>
-    <div style="margin-top:24px"><details><summary>¿Necesito el checador para usar la pre-nómina?</summary><p>La pre-nómina se alimenta de los registros del checador. Si tu equipo aún no checa con él, te ayudamos a comenzar.</p></details><details><summary>¿Cuánto cuesta?</summary><p>Es una cotización a la medida. Te la damos por WhatsApp según tu número de empleados y tus reglas de pago.</p></details></div>
+    <div style="margin-top:24px"><details><summary>¿Qué diferencia hay entre pre-nómina y nómina?</summary><p>La pre-nómina es el cálculo previo: las horas trabajadas de cada empleado en el periodo. La nómina es el pago final con todos sus conceptos. La pre-nómina te deja esa base lista y revisada.</p></details><details><summary>¿Necesito el checador para usar la pre-nómina?</summary><p>Sí, la pre-nómina se alimenta de los registros del checador. Si tu equipo aún no lo usa, te ayudamos a empezar; cuesta $15 MXN por usuario al mes más una activación inicial.</p></details><details><summary>¿Sirve si tengo empleados en varias sucursales?</summary><p>Sí. Todas las sucursales registran en la misma cuenta del checador, así que el cálculo sale de un solo lugar.</p></details><details><summary>¿Puedo incluir los turnos de guardia?</summary><p>Sí. El cálculo de salarios para guardias se integra con la pre-nómina.</p></details><details><summary>¿Cuánto cuesta?</summary><p>Es una cotización a la medida, según tu número de empleados y la forma de cálculo. Te la damos por WhatsApp.</p></details><details><summary>¿Emiten factura?</summary><p>Sí, todos nuestros servicios pueden facturarse en México.</p></details></div>
   </div>
 </section>
 </main>
 
 <footer>
 <div class="wrap foot-grid">
-  <div><b>H-Tech Soluciones</b>Checador de empleados, punto de venta, asesoría contable, Odoo y sitios web para PyMEs en México.</div>
-  <div><b>Productos</b><a href="/checador/">Checador de empleados</a><a href="/punto-de-venta/">Punto de venta</a><a href="/sitios-web/">Sitios web</a><a href="/asesoria-contable/">Asesoría contable</a><a href="/odoo/">Odoo</a></div>
-  <div><b>Por giro</b><a href="/checador/restaurantes/">Checador para restaurantes</a><a href="/checador/tiendas-y-sucursales/">Checador para tiendas y sucursales</a><a href="/punto-de-venta/abarrotes/">Punto de venta para abarrotes</a><a href="/punto-de-venta/cafeterias/">Punto de venta para cafeterías</a></div>
-  <div><b>Recursos</b><a href="/registro-de-jornada-2027/">Registro electrónico de jornada 2027</a><a href="/jornada-40-horas/">Jornada laboral de 40 horas</a><a href="/calculadora-horas-extra/">Calculadora de horas extra</a></div>
+  <div><b>H-Tech Soluciones</b>Herramientas para controlar la operación de tu PyME en México: asistencia, nómina, ventas, contabilidad, presencia digital y seguridad.</div>
+  <div><b>Asistencia y nómina</b><a href="/checador/">Checador de empleados</a><a href="/pre-nomina/">Pre-nómina</a><a href="/guardias/">Salarios para guardias</a></div>
+  <div><b>Operación y contabilidad</b><a href="/punto-de-venta/">Punto de venta</a><a href="/inventarios-codigo-de-barras/">Inventarios con código de barras</a><a href="/odoo/">Odoo</a><a href="/asesoria-contable/">Asesoría contable</a><a href="/sitios-web/">Sitios web</a></div>
+  <div><b>Seguridad y RH</b><a href="/camaras-de-seguridad/">Cámaras de seguridad</a><a href="/reclutamiento/">Reclutamiento y selección</a><a href="/registro-de-jornada-2027/">Registro de jornada 2027</a><a href="/calculadora-horas-extra/">Calculadora de horas extra</a></div>
   <div class="foot-legal">+52 1 56 6727 3196 · contacto@htechsoluciones.com.mx<br>Aviso de Privacidad · Términos y Condiciones de Servicio</div>
 </div>
 </footer>
 
-<a class="btn mint fab" href="https://wa.me/5215667273196?text=Hola%2C%20quiero%20cotizar%20pre-n%C3%B3mina%20conectada%20al%20checador" target="_blank" rel="noopener">💬 Cotizar por WhatsApp</a>
+<a class="btn mint fab" href="https://wa.me/5215667273196?text=Hola%2C%20quiero%20cotizar%20la%20pre-n%C3%B3mina" target="_blank" rel="noopener">💬 Cotizar por WhatsApp</a>
 
 <script src="/animaciones.js" defer></script>
 <script src="/app.js" defer></script>
