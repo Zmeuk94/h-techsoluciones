@@ -283,3 +283,21 @@ nav details.svc .panel a.all{grid-column:1/-1;border-top:1px solid var(--line);b
 nav details.svc{position:static}
 nav details.svc .panel{position:absolute;top:100%;left:0;right:0;width:auto;grid-template-columns:1fr;max-height:70vh;overflow:auto}
 }
+
+/* Preguntas frecuentes */
+#faq .faq-list{margin-top:28px;display:grid;gap:10px}
+#faq .faq-g{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--lav);margin:22px 0 4px}
+#faq .faq-g:first-child{margin-top:0}
+#faq details{border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:0;transition:border-color .2s,box-shadow .2s}
+#faq details:last-of-type{border-bottom:1px solid var(--line)}
+#faq details[open]{border-color:var(--lav);box-shadow:0 10px 28px -16px rgba(31,79,216,.6)}
+#faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;font-size:1.05rem}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary::marker{content:""}
+#faq summary::after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--lav-soft);color:var(--lav);font-size:1.3rem;font-weight:600;transition:transform .25s}
+#faq details[open] summary::after{transform:rotate(45deg)}
+#faq summary:hover{color:var(--lav)}
+#faq details p{padding:0 22px 20px;margin-top:0;max-width:none}
+#faq details p a{color:var(--lav);font-weight:600}
+#faq .lede a{color:var(--lav);font-weight:600}
+@media(max-width:640px){#faq summary{padding:16px 18px;font-size:1rem}#faq details p{padding:0 18px 18px}}

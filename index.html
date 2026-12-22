@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 <link rel="stylesheet" href="animaciones.css">
 <script type="application/ld+json">
 {
@@ -48,14 +48,18 @@
       "url": "https://h-techsoluciones.com/",
       "name": "H-Tech Soluciones",
       "inLanguage": "es-MX",
-      "publisher": {"@id": "https://h-techsoluciones.com/#org"}
+      "publisher": {
+        "@id": "https://h-techsoluciones.com/#org"
+      }
     },
     {
       "@type": "Service",
       "name": "Punto de venta sin renta mensual",
       "serviceType": "Sistema de punto de venta",
       "url": "https://h-techsoluciones.com/punto-de-venta/",
-      "provider": {"@id": "https://h-techsoluciones.com/#org"},
+      "provider": {
+        "@id": "https://h-techsoluciones.com/#org"
+      },
       "areaServed": "MX",
       "description": "Licencia de pago único con ventas e inventario en un solo lugar y primer año de mantenimiento incluido."
     },
@@ -64,7 +68,9 @@
       "name": "Diseño de sitios web para PyMEs",
       "serviceType": "Diseño web",
       "url": "https://h-techsoluciones.com/sitios-web/",
-      "provider": {"@id": "https://h-techsoluciones.com/#org"},
+      "provider": {
+        "@id": "https://h-techsoluciones.com/#org"
+      },
       "areaServed": "MX",
       "description": "Sitios web rápidos, listos para el celular y con botón directo a WhatsApp para recibir clientes."
     },
@@ -73,7 +79,9 @@
       "name": "Asesoría contable para PyMEs",
       "serviceType": "Asesoría contable",
       "url": "https://h-techsoluciones.com/asesoria-contable/",
-      "provider": {"@id": "https://h-techsoluciones.com/#org"},
+      "provider": {
+        "@id": "https://h-techsoluciones.com/#org"
+      },
       "areaServed": "MX",
       "description": "Asesoría contable para PyMEs en México: contabilidad al día y cumplimiento de obligaciones fiscales."
     },
@@ -82,7 +90,9 @@
       "name": "Implementación de Odoo para PyMEs",
       "serviceType": "Implementación de software ERP",
       "url": "https://h-techsoluciones.com/odoo/",
-      "provider": {"@id": "https://h-techsoluciones.com/#org"},
+      "provider": {
+        "@id": "https://h-techsoluciones.com/#org"
+      },
       "areaServed": "MX",
       "description": "Implementación de Odoo para PyMEs en México: ventas, inventario y contabilidad en un solo sistema."
     },
@@ -92,17 +102,123 @@
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android, iOS",
       "url": "https://h-techsoluciones.com/checador/",
-      "provider": {"@id": "https://h-techsoluciones.com/#org"},
-      "offers": {"@type": "Offer", "price": "15", "priceCurrency": "MXN", "description": "Por usuario activo al mes"}
+      "provider": {
+        "@id": "https://h-techsoluciones.com/#org"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "15",
+        "priceCurrency": "MXN",
+        "description": "Por usuario activo al mes"
+      }
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "¿Cómo se cobra el checador digital?", "acceptedAnswer": {"@type": "Answer", "text": "Pagas $15 MXN al mes por cada empleado activo, sin paquetes mínimos. Además hay una activación inicial, que te confirmamos al cotizar."}},
-        {"@type": "Question", "name": "¿Necesito comprar un reloj checador?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tus empleados registran entradas y salidas desde su celular, con ubicación GPS y fotografía."}},
-        {"@type": "Question", "name": "¿Emiten factura fiscal?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, todos nuestros servicios y licencias pueden facturarse en México."}},
-        {"@type": "Question", "name": "¿Me sirve para el registro electrónico de jornada de la reforma laboral?", "acceptedAnswer": {"@type": "Answer", "text": "El checador guarda cada entrada y salida con fecha, hora, ubicación y foto, que es la base del registro electrónico de jornada. Conviene revisar con tu contador o abogado laboral los detalles que apliquen a tu empresa."}},
-        {"@type": "Question", "name": "¿Puedo tener empleados en oficina y otros en home office?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Conviven en la misma cuenta: puntos presenciales y registro remoto con ubicación GPS y fotografía."}}
+        {
+          "@type": "Question",
+          "name": "¿Qué servicios ofrece H-Tech Soluciones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ayudamos a PyMEs en México con checador de empleados, pre-nómina, salarios para guardias, punto de venta, inventarios con código de barras, sitios web, asesoría contable, implementación de Odoo, cámaras de seguridad y reclutamiento y selección de personal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo obtengo una cotización?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Llena el formulario de esta página o escríbenos por WhatsApp al +52 1 56 6727 3196. Los precios de los servicios a la medida se confirman con una cotización, sin compromiso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Emiten factura fiscal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, todos nuestros servicios y licencias pueden facturarse en México."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se cobra el checador digital?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pagas $15 MXN al mes por cada empleado activo, sin paquetes mínimos. Además hay una activación inicial, que te confirmamos al cotizar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito comprar un reloj checador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tus empleados registran entradas y salidas desde su celular, PC o tableta, con ubicación GPS y fotografía."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Me sirve para el registro electrónico de jornada de la reforma laboral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El checador guarda cada entrada y salida con fecha, hora, ubicación y foto, que es la base del registro electrónico de jornada. Te recomendamos revisar con tu contador o abogado laboral los detalles que apliquen a tu empresa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo tener empleados en oficina y otros en home office?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Conviven en la misma cuenta: puntos presenciales y registro remoto con ubicación GPS y fotografía."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es la pre-nómina conectada al checador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es el cálculo previo a tu nómina hecho con las entradas y salidas del checador, sin capturar horas a mano. Si tienes turnos de guardia, su pago especial se calcula con sus propias reglas y se suma. Ver pre-nómina."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El punto de venta tiene renta mensual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Pagas una licencia única y el primer año de mantenimiento va incluido. Ver punto de venta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué incluye la implementación de Odoo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Configuramos Odoo a tu medida para tener ventas, inventario y contabilidad en un solo sistema. Ver implementación de Odoo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona el inventario con código de barras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Registras las entradas y salidas de mercancía escaneando el código de barras, y tus existencias quedan en un solo lugar, sin errores de captura. Ver inventarios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Instalan cámaras de seguridad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Instalamos y configuramos las cámaras, manejamos varias gamas y puedes ver el video desde tu celular. El presupuesto es personalizado. Ver cámaras de seguridad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo es el proceso de reclutamiento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Definimos el perfil del puesto, filtramos CV, aplicamos pruebas de aptitudes, psicométricas y técnicas, hacemos una entrevista por competencias y te entregamos un reporte para tu decisión. Ver reclutamiento."
+          }
+        }
       ]
     }
   ]
@@ -262,13 +378,8 @@
 <section class="block tight" id="faq">
   <div class="wrap">
     <h2 class="rv">Preguntas frecuentes</h2>
-    <div style="margin-top:24px">
-      <details><summary>¿Cómo se cobra el checador digital?</summary><p>Pagas $15 MXN al mes por cada empleado activo, sin paquetes mínimos. Además hay una activación inicial, que te confirmamos al cotizar.</p></details>
-      <details><summary>¿Necesito comprar un reloj checador?</summary><p>No. Tus empleados registran entradas y salidas desde su celular, con ubicación GPS y fotografía.</p></details>
-      <details><summary>¿Me sirve para el registro electrónico de jornada de la reforma laboral?</summary><p>El checador guarda cada entrada y salida con fecha, hora, ubicación y foto, que es la base del registro electrónico de jornada. Te recomendamos revisar con tu contador o abogado laboral los detalles que apliquen a tu empresa.</p></details>
-      <details><summary>¿Puedo tener empleados en oficina y otros en home office?</summary><p>Sí. Conviven en la misma cuenta: puntos presenciales y registro remoto con ubicación GPS y fotografía.</p></details>
-      <details><summary>¿Emiten factura fiscal?</summary><p>Sí, todos nuestros servicios y licencias pueden facturarse en México.</p></details>
-    </div>
+    <p class="lede rv">Todo lo que nos preguntan sobre nuestros servicios. ¿No encuentras tu duda? <a href="https://wa.me/5215667273196?text=Hola%2C%20tengo%20una%20pregunta" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p>
+    <div class="faq-list"><h3 class="faq-g rv">General</h3><details><summary>¿Qué servicios ofrece H-Tech Soluciones?</summary><p>Ayudamos a PyMEs en México con <a href="/checador/">checador de empleados</a>, <a href="/pre-nomina/">pre-nómina</a>, <a href="/guardias/">salarios para guardias</a>, <a href="/punto-de-venta/">punto de venta</a>, <a href="/inventarios-codigo-de-barras/">inventarios con código de barras</a>, <a href="/sitios-web/">sitios web</a>, <a href="/asesoria-contable/">asesoría contable</a>, <a href="/odoo/">implementación de Odoo</a>, <a href="/camaras-de-seguridad/">cámaras de seguridad</a> y <a href="/reclutamiento/">reclutamiento y selección de personal</a>.</p></details><details><summary>¿Cómo obtengo una cotización?</summary><p>Llena el formulario de esta página o escríbenos por WhatsApp al +52 1 56 6727 3196. Los precios de los servicios a la medida se confirman con una cotización, sin compromiso.</p></details><details><summary>¿Emiten factura fiscal?</summary><p>Sí, todos nuestros servicios y licencias pueden facturarse en México.</p></details><h3 class="faq-g rv">Asistencia y nómina</h3><details><summary>¿Cómo se cobra el checador digital?</summary><p>Pagas $15 MXN al mes por cada empleado activo, sin paquetes mínimos. Además hay una activación inicial, que te confirmamos al cotizar.</p></details><details><summary>¿Necesito comprar un reloj checador?</summary><p>No. Tus empleados registran entradas y salidas desde su celular, PC o tableta, con ubicación GPS y fotografía.</p></details><details><summary>¿Me sirve para el registro electrónico de jornada de la reforma laboral?</summary><p>El checador guarda cada entrada y salida con fecha, hora, ubicación y foto, que es la base del registro electrónico de jornada. Te recomendamos revisar con tu contador o abogado laboral los detalles que apliquen a tu empresa.</p></details><details><summary>¿Puedo tener empleados en oficina y otros en home office?</summary><p>Sí. Conviven en la misma cuenta: puntos presenciales y registro remoto con ubicación GPS y fotografía.</p></details><details><summary>¿Qué es la pre-nómina conectada al checador?</summary><p>Es el cálculo previo a tu nómina hecho con las entradas y salidas del checador, sin capturar horas a mano. Si tienes turnos de guardia, su pago especial se calcula con sus propias reglas y se suma. <a href="/pre-nomina/">Ver pre-nómina</a>.</p></details><h3 class="faq-g rv">Ventas, operación y contabilidad</h3><details><summary>¿El punto de venta tiene renta mensual?</summary><p>No. Pagas una licencia única y el primer año de mantenimiento va incluido. <a href="/punto-de-venta/">Ver punto de venta</a>.</p></details><details><summary>¿Qué incluye la implementación de Odoo?</summary><p>Configuramos Odoo a tu medida para tener ventas, inventario y contabilidad en un solo sistema. <a href="/odoo/">Ver implementación de Odoo</a>.</p></details><details><summary>¿Cómo funciona el inventario con código de barras?</summary><p>Registras las entradas y salidas de mercancía escaneando el código de barras, y tus existencias quedan en un solo lugar, sin errores de captura. <a href="/inventarios-codigo-de-barras/">Ver inventarios</a>.</p></details><h3 class="faq-g rv">Seguridad y recursos humanos</h3><details><summary>¿Instalan cámaras de seguridad?</summary><p>Sí. Instalamos y configuramos las cámaras, manejamos varias gamas y puedes ver el video desde tu celular. El presupuesto es personalizado. <a href="/camaras-de-seguridad/">Ver cámaras de seguridad</a>.</p></details><details><summary>¿Cómo es el proceso de reclutamiento?</summary><p>Definimos el perfil del puesto, filtramos CV, aplicamos pruebas de aptitudes, psicométricas y técnicas, hacemos una entrevista por competencias y te entregamos un reporte para tu decisión. <a href="/reclutamiento/">Ver reclutamiento</a>.</p></details></div>
   </div>
 </section>
 
