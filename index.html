@@ -122,7 +122,7 @@
   <div class="wrap">
     <header class="top">
       <a class="logo" href="./" aria-label="H-Tech Soluciones, inicio"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="logo-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F4FD8"/><stop offset="1" stop-color="#0E7490"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#logo-g)"/><rect x="15" y="14" width="8" height="36" rx="4" fill="#fff"/><rect x="41" y="14" width="8" height="36" rx="4" fill="#fff"/><path d="M21 33 L29 40 L44 24" fill="none" stroke="#34D399" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="logo-text">H-Tech<small>Soluciones</small></span></a>
-      <nav aria-label="Principal"><a href="/checador/">Checador</a><details class="svc"><summary>Servicios</summary><div class="panel"><a href="/punto-de-venta/">Punto de venta</a><a href="/sitios-web/">Sitios web</a><a href="/asesoria-contable/">Asesoría contable</a><a href="/odoo/">Odoo</a><a href="/#servicios">Todos los servicios</a></div></details><a href="#cotiza" class="nav-cta">Cotiza</a></nav>
+      <nav aria-label="Principal"><a href="/checador/">Checador</a><details class="svc"><summary>Servicios</summary><div class="panel"><div class="grp"><b>Asistencia y nómina</b><a href="/#pre-nomina">Pre-nómina</a><a href="/#guardias">Guardias</a></div><div class="grp"><b>Ventas y operación</b><a href="/punto-de-venta/">Punto de venta</a><a href="/#inventarios">Inventarios con código de barras</a></div><div class="grp"><b>Presencia digital y contabilidad</b><a href="/sitios-web/">Sitios web</a><a href="/asesoria-contable/">Asesoría contable</a><a href="/odoo/">Odoo</a></div><div class="grp"><b>Seguridad y recursos humanos</b><a href="/#camaras">Cámaras de seguridad</a><a href="/#reclutamiento">Reclutamiento</a></div><a href="/#servicios" class="all">Ver todos los servicios →</a></div></details><a href="#cotiza" class="nav-cta">Cotiza</a></nav>
     </header>
     <div class="grid">
       <div>
@@ -217,13 +217,13 @@
     <p class="rv" style="margin:40px 0 0;color:var(--lav);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem">Asistencia y nómina</p>
     <div class="bento">
       <a class="card b link rv" href="checador/"><span class="ic" aria-hidden="true">⏱️</span><h3>Checador de empleados con GPS y foto</h3><p>Entradas, salidas y retardos desde el celular, con GPS y foto en cada registro.</p><span class="go">Desde $15 MXN por usuario al mes, sin paquetes mínimos.</span></a>
-      <div class="card c rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">🧮</span><span class="tag">Nuevo</span><h3>Pre-nómina conectada al checador</h3><p>Calcula la pre-nómina con las entradas y salidas del checador, sin capturar horas a mano.</p><span class="go">Cotización a la medida.</span></div>
-      <div class="card a rv" style="transition-delay:.2s"><span class="ic" aria-hidden="true">🛡️</span><span class="tag">Nuevo</span><h3>Salarios especiales para guardias</h3><p>Calcula el pago de los turnos de guardia con sus reglas propias, separadas de la nómina normal.</p><span class="go">Cotización a la medida.</span></div>
+      <div id="pre-nomina" class="card c rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">🧮</span><span class="tag">Nuevo</span><h3>Pre-nómina conectada al checador</h3><p>Calcula la pre-nómina con las entradas y salidas del checador, sin capturar horas a mano.</p><span class="go">Cotización a la medida.</span></div>
+      <div id="guardias" class="card a rv" style="transition-delay:.2s"><span class="ic" aria-hidden="true">🛡️</span><span class="tag">Nuevo</span><h3>Salarios especiales para guardias</h3><p>Calcula el pago de los turnos de guardia con sus reglas propias, separadas de la nómina normal.</p><span class="go">Cotización a la medida.</span></div>
     </div>
     <p class="rv" style="margin:40px 0 0;color:var(--lav);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem">Ventas y operación</p>
     <div class="bento">
       <a class="card a link rv" href="punto-de-venta/"><span class="ic" aria-hidden="true">🧾</span><h3>Punto de venta sin rentas</h3><p>Ventas e inventario en un solo lugar, con licencia de pago único y primer año de mantenimiento incluido.</p><span class="go">Cotización a la medida.</span></a>
-      <div class="card b rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">📦</span><span class="tag">Nuevo</span><h3>Inventarios con código de barras</h3><p>Registra entradas y salidas de mercancía leyendo el código de barras, sin errores de captura.</p><span class="go">Cotización a la medida.</span></div>
+      <div id="inventarios" class="card b rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">📦</span><span class="tag">Nuevo</span><h3>Inventarios con código de barras</h3><p>Registra entradas y salidas de mercancía leyendo el código de barras, sin errores de captura.</p><span class="go">Cotización a la medida.</span></div>
     </div>
     <p class="rv" style="margin:40px 0 0;color:var(--lav);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem">Presencia digital y contabilidad</p>
     <div class="bento">
@@ -233,8 +233,8 @@
     </div>
     <p class="rv" style="margin:40px 0 0;color:var(--lav);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem">Seguridad y recursos humanos</p>
     <div class="bento">
-      <div class="card c rv"><span class="ic" aria-hidden="true">📹</span><h3>Cámaras de seguridad</h3><p>Instalación y configuración de cámaras, con el video disponible desde tu celular.</p><span class="go">Presupuesto personalizado.</span></div>
-      <div class="card b rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">👥</span><span class="tag">Nuevo</span><h3>Reclutamiento y selección de personal</h3><p>Búsqueda, evaluación y selección de candidatos, con reporte para tu decisión de contratación.</p><span class="go">Cotización a la medida, según puestos y pruebas.</span></div>
+      <div id="camaras" class="card c rv"><span class="ic" aria-hidden="true">📹</span><h3>Cámaras de seguridad</h3><p>Instalación y configuración de cámaras, con el video disponible desde tu celular.</p><span class="go">Presupuesto personalizado.</span></div>
+      <div id="reclutamiento" class="card b rv" style="transition-delay:.1s"><span class="ic" aria-hidden="true">👥</span><span class="tag">Nuevo</span><h3>Reclutamiento y selección de personal</h3><p>Búsqueda, evaluación y selección de candidatos, con reporte para tu decisión de contratación.</p><span class="go">Cotización a la medida, según puestos y pruebas.</span></div>
     </div>
     <div class="combo">
       <div class="rv"><h3>Operación Total</h3><p>Checador + Punto de Venta. Al adquirir tu punto de venta, la activación de tu checador tiene 50% de descuento.</p></div>

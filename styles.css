@@ -262,13 +262,17 @@ footer .wrap{flex-direction:column}
 }
 @media(max-width:380px){h1{font-size:1.85rem}.logo{font-size:1.2rem}.fab{font-size:.9rem}}
 
-/* Menú desplegable de servicios (sin JavaScript) */
+/* Menú desplegable de servicios por categorías (sin JavaScript) */
 nav details.svc{position:relative}
 nav details.svc summary{list-style:none;cursor:pointer;color:var(--muted)}
 nav details.svc summary::-webkit-details-marker{display:none}
 nav details.svc summary::after{content:" ▾";font-size:.8em}
 nav details.svc summary:hover,nav details.svc[open] summary{color:var(--ink)}
-nav details.svc .panel{position:absolute;top:calc(100% + 12px);right:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:8px;display:grid;gap:2px;min-width:220px;box-shadow:0 12px 32px rgba(0,0,0,.14);z-index:50}
-nav details.svc .panel a{display:block;padding:9px 12px;border-radius:10px;color:var(--ink);white-space:nowrap}
+nav details.svc .panel{position:absolute;top:calc(100% + 12px);right:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;grid-template-columns:1fr;gap:10px 18px;width:min(560px,calc(100vw - 32px));box-shadow:0 12px 32px rgba(0,0,0,.14);z-index:50}
+@media(min-width:860px){nav details.svc .panel{grid-template-columns:1fr 1fr}}
+nav details.svc .grp{display:grid;gap:2px;align-content:start}
+nav details.svc .grp b{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--lav);padding:0 12px 4px}
+nav details.svc .panel a{display:block;padding:7px 12px;border-radius:10px;color:var(--ink);white-space:normal}
 nav details.svc .panel a:hover{background:var(--line)}
 nav details.svc .panel a.on{box-shadow:none;font-weight:600;color:var(--lav)}
+nav details.svc .panel a.all{grid-column:1/-1;border-top:1px solid var(--line);border-radius:0;margin-top:4px;padding-top:12px;font-weight:600;color:var(--lav)}
