@@ -1,7 +1,7 @@
 /* Comportamiento del sitio de H-Tech Soluciones: botones de selección, calculadora y formulario.
    Cambia 52XXXXXXXXXX por tu número de WhatsApp (con lada 52, sin + ni espacios). */
 (function () {
-  var WHATSAPP = "52XXXXXXXXXX";
+  var WHATSAPP = "525667273196";
   var CORREO = "contacto@htechsoluciones.com.mx";
   var PRECIO_USUARIO = 15;
   var reducir = matchMedia("(prefers-reduced-motion: reduce)").matches;
