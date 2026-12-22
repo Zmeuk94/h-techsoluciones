@@ -79,3 +79,15 @@
     $("sent").hidden = false;
   });
 })();
+
+/* Menú de servicios plegable en celular */
+(function () {
+  var btn = document.querySelector(".mnav-btn");
+  if (!btn) return;
+  var nav = btn.closest("nav");
+  function set(open) { nav.classList.toggle("open", open); btn.setAttribute("aria-expanded", open ? "true" : "false"); }
+  btn.addEventListener("click", function (e) { e.stopPropagation(); set(!nav.classList.contains("open")); });
+  document.addEventListener("click", function (e) { if (!nav.contains(e.target)) set(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+  nav.querySelectorAll(".cats a").forEach(function (a) { a.addEventListener("click", function () { set(false); }); });
+})();
