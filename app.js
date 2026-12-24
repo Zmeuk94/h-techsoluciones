@@ -2,7 +2,7 @@
    Cambia 52XXXXXXXXXX por tu número de WhatsApp (con lada 52, sin + ni espacios). */
 (function () {
   var WHATSAPP = "5215667273196";
-  var CORREO = "contacto@htechsoluciones.com.mx";
+  var CORREO = "contacto@h-techsoluciones.com";
   var PRECIO_USUARIO = 15;
   var reducir = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var $ = function (id) { return document.getElementById(id); };
